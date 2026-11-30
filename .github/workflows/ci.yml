@@ -14,11 +14,11 @@ jobs:
     name: Lint, Typecheck, and Test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - name: Check repository hygiene
         run: bash scripts/check-repo-hygiene.sh
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
           cache: npm
@@ -40,7 +40,12 @@ jobs:
           echo "$RUNNER_TEMP/stellar-cli" >> "$GITHUB_PATH"
       - run: npm ci
       - name: Verify package manifest and lockfile are synchronized
-        run: git diff --exit-code -- package-lock.json
+        run: |
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          if ! git diff --exit-code -- package-lock.json; then
+            echo "::error file=package-lock.json::package-lock.json is out of sync with package.json. Run 'npm install --package-lock-only' locally and commit the result."
+            exit 1
+          fi
       - name: npm audit (moderate+ advisory gate)
         run: |
           npm audit --audit-level=moderate --json > npm-audit.json
@@ -48,11 +53,12 @@ jobs:
           exit $EXIT
       - name: Upload audit report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: npm-audit-report
           path: npm-audit.json
       - run: npm run lint
+      - run: npm run spellcheck
       - run: npm run typecheck
       - run: npm run test
 
@@ -60,11 +66,11 @@ jobs:
     name: Verify Bundle Freshness
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - name: Check repository hygiene
         run: bash scripts/check-repo-hygiene.sh
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
           cache: npm
@@ -96,7 +102,7 @@ jobs:
 
     steps:
       - name: Checkout PR head
-        uses: actions/checkout@v4
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           # Full history needed so git worktree add can fetch the base ref
           fetch-depth: 0
@@ -110,7 +116,7 @@ jobs:
           components: rustfmt
 
       - name: Cache native simulation helper
-        uses: actions/cache@v4
+        uses: actions/cache@0400d5f644dc74513175e3cd8d07132dd4860809 # v4.2.4
         with:
           path: |
             native/simulation/target
@@ -180,7 +186,7 @@ jobs:
 
       - name: Upload sidecar isolation evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: weighin-sidecar-isolation
           path: ${{ runner.temp }}/weighin-sidecar-isolation.*
@@ -199,7 +205,7 @@ jobs:
 
       - name: Upload Report Artifact
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: weighin-artifacts
           path: |
@@ -221,7 +227,7 @@ jobs:
 
       - name: Upload token transfer evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: token-transfer-capture
           path: token-transfer-capture/

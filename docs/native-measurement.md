@@ -75,6 +75,17 @@ Before establishing RPC connections, initializing deployer accounts, or submitti
 - **Multi-error aggregation**: When multiple declared WASMs are invalid across one or more contracts, WeighIn aggregates all validation failures into a single contextual error listing `[fixtureId / contractLabel]`, failing closed before funding accounts.
 - **Strict target resolution**: Cross-target substitution (e.g., falling back to `wasm32-unknown-unknown` when `wasm32v1-none` is declared) is disabled by default. If a declared path is missing, measurement fails immediately. To opt in explicitly, pass `--allow-cross-target-substitution` in the CLI, `allow-cross-target-substitution: true` in the Action, or set `WEIGHIN_ALLOW_CROSS_TARGET_SUBSTITUTION=true`.
 
+## Deployment confirmation deadline
+
+Each submitted WASM upload or contract-creation transaction has a bounded
+confirmation deadline of 30 seconds by default. Set the Action input
+`deployment-timeout-seconds`, the CLI option `--deployment-timeout-seconds`, or
+the public `RunMeasurementOptions.deploymentTimeoutSeconds` property to an
+integer from 1 through 600 seconds. The deadline covers RPC polling and a
+pending RPC response; expiry fails closed with the transaction phase, hash and
+elapsed time. The deadline applies separately to each submitted transaction,
+not to the whole measurement.
+
 ## Source and immutable state
 
 CPU comes directly from `simulated_instructions`; memory from `simulated_memory`.
@@ -138,6 +149,7 @@ Measurement and helper operations accept an optional `signal?: AbortSignal` acro
 - **Native helper execution**: `simulateSnapshot` and `execute` pass `signal` to Node's `execFile`, which terminates the spawned native helper child process promptly (`SIGTERM` / `SIGKILL`) on abort.
 - **Simulation and transient recovery**: `measureInvocation` aborts transient captive-core retry delays immediately upon cancellation and halts retry loops.
 - **Resource protection**: Caller-provided key files (`keyFile`) are never created, modified or deleted by the API, whether a run succeeds, fails or is cancelled. When no `keyFile` is given, the API creates a private temporary directory for the deployer key and removes it when the run finishes, fails or is cancelled, so each such run uses a fresh deployer account. Scratch files are cleaned up.
+- **Shared deployer sequence serialization**: When multiple API calls or concurrent contract deployments in the same process use a shared caller-supplied deployer account, transaction sequence usage is serialized via same-process mutex locking keyed by network and public account. Ownership is released on rejected or failed transactions so concurrent calls neither sign duplicate sequence numbers nor hang.
 - **Fail-closed guarantees**: Cancelled measurements throw explicit cancellation errors (`AbortError`) and never produce synthetic zero or fallback benchmarks.
 - **Action cancellation scope**: `src/cancellation.ts` handles `SIGTERM`/`SIGINT` for the Action by aborting the measurement signal, terminating tracked child processes (git, Stellar/Cargo builds, custom build commands, native helper) with `SIGTERM` then `SIGKILL`, and only afterward removing owned temporary paths. Owned paths are limited to fresh `weighin-` `mkdtemp` directories directly under the OS temporary root: the BASE worktree, the Action-owned deployer key directory and build scratch directories. The caller's HEAD checkout, caller-supplied `keyFile`, report and metadata outputs are never registered for cleanup. A cancelled run sets a nonzero exit code and reports failure; no passing benchmark or policy result is published.
 

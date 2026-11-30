@@ -13,6 +13,20 @@ in pull requests.
 SDK 28.0.0, Stellar CLI 28.1.0 and Rust 1.95.0. See
 [verified evidence](docs/EVIDENCE.md) and [known limitations](docs/KNOWN_LIMITATIONS.md).
 
+## Table of Contents
+
+- [Key Features](#key-features)
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Configuration](#configuration)
+- [Troubleshooting](#troubleshooting)
+
+## Key Features
+
+- Compare Soroban simulation resource usage between BASE and HEAD.
+- Match benchmark cases by stable fixture IDs across revisions.
+- Enforce regression thresholds and absolute resource caps in CI.
+
 ## Why WeighIn
 
 A contract change can preserve its interface while increasing metered compute,
@@ -57,6 +71,12 @@ paired. Report-only execution passed; `strict_zero_tolerance` on CPU produced
 violations and Action exit 1. The [hosted proof](https://github.com/WeighInNG/WeighIn/actions/runs/37853815025)
 verified that expected failure. Its enclosing verification job is intentionally
 green. [Exact source, hashes, reports and raw responses](docs/EVIDENCE.md) are retained.
+
+## Installation
+
+Use the WeighIn GitHub Action by copying the [benchmark workflow](.github/workflows/weighin.yml)
+into your repository. For local CLI use, install WeighIn with `npm install -g weighin`.
+See the [contributor setup guide](CONTRIBUTING.md#install) to build from source.
 
 ## Quick Start
 
@@ -216,6 +236,7 @@ All supported inputs are declared in [action.yml](action.yml):
 | `trusted-policy-ref` | Optional ref fetched from `origin` for an immutable policy source; must be paired with `trusted-policy-path` |
 | `trusted-policy-path` | Repository path read from the resolved trusted policy commit; HEAD cannot replace it |
 | `rpc-url` | Compatible standalone RPC; default `http://localhost:8000/rpc`. See [RPC authentication](docs/RPC-AUTH.md) and [rate limits](docs/RPC-RATE-LIMITS.md). |
+| `deployment-timeout-seconds` | Per-transaction deployment confirmation deadline; integer 1–600, default 30. |
 | `base-ref` | Baseline branch, tag, or commit SHA; PR base branch, otherwise `main`, if omitted. Invalid refs are rejected before builds or deployment. |
 | `rust-toolchain` | Contract-build Rustup override; does not change pinned native-helper toolchain |
 | `build-command` | Custom shell build command in each revision; replaces default build guarantees |
@@ -289,6 +310,14 @@ do not evaluate absolute caps. An absent policy and an explicitly empty global
 limits table remain report-only. Prefer targeted rules as in the quick start.
 Omitting `config-path` still loads the default file if it exists.
 
+## Troubleshooting
+
+- For RPC or network errors, start with [Endpoint diagnostics](#endpoint-diagnostics).
+- If a benchmark has no baseline match, check that both revisions contain the
+  fixture and use the same [benchmark identity](#benchmark-identity).
+- For unsupported configurations or unavailable metrics, see the
+  [known limitations](docs/KNOWN_LIMITATIONS.md).
+
 ## Benchmark Identity
 
 The comparison tuple is `(fixture_id, logical_id, function_name, case_id)`.
@@ -317,7 +346,9 @@ The CLI measures existing WASMs and writes JSON; it does not build, compare
 revisions, enforce thresholds or post comments. Provision the native helper/RPC,
 then run `node dist/cli.js <fixtures.json> --rpc-url <standalone-rpc> --output <results.json>`
 from a built checkout. Pass `--helper-path <path>` to use an existing compatible
-native helper. See [native provisioning](docs/native-measurement.md).
+native helper. `--deployment-timeout-seconds <n>` sets the per-transaction
+deployment confirmation deadline (1–600 seconds, default 30). See
+[native provisioning](docs/native-measurement.md).
 
 Run `node dist/cli.js --help` (or `-h`) for supported usage and
 `node dist/cli.js --version` for the installed package version. Both are
@@ -328,12 +359,13 @@ they write no result file.
 The argument grammar is `weighin [options] [fixtures.json] [results.json]`.
 Zero positionals use the documented defaults, the first positional selects the
 fixtures file and the second selects the legacy positional output path.
-`--rpc-url <url>` and `--output <path>` accept exactly one value and may appear
-in any order (`--output -` writes JSON to stdout). A token beginning with `--`
-is never treated as an option value, and `--` ends option parsing so positional
-paths may begin with a dash. Unknown options, missing values, duplicate scalar
-options (`--rpc-url`, `--output`, `--helper-path`), extra positionals and
-combining a positional output with `--output` are rejected with a usage
+`--rpc-url <url>`, `--deployment-timeout-seconds <n>` and `--output <path>`
+accept exactly one value and may appear in any order (`--output -` writes JSON
+to stdout). A token beginning with `--` is never treated as an option value,
+and `--` ends option parsing so positional paths may begin with a dash. Unknown
+options, missing values, duplicate scalar options (`--rpc-url`,
+`--deployment-timeout-seconds`, `--output`, `--helper-path`), extra positionals
+and combining a positional output with `--output` are rejected with a usage
 diagnostic before any fixture, Git or RPC work.
 
 SDK metadata is reported per contract from the Cargo workspace/lock owning each
