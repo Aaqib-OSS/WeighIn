@@ -236,6 +236,7 @@ All supported inputs are declared in [action.yml](action.yml):
 | `trusted-policy-ref` | Optional ref fetched from `origin` for an immutable policy source; must be paired with `trusted-policy-path` |
 | `trusted-policy-path` | Repository path read from the resolved trusted policy commit; HEAD cannot replace it |
 | `rpc-url` | Compatible standalone RPC; default `http://localhost:8000/rpc`. See [RPC authentication](docs/RPC-AUTH.md) and [rate limits](docs/RPC-RATE-LIMITS.md). |
+| `deployment-timeout-seconds` | Per-transaction deployment confirmation deadline; integer 1–600, default 30. |
 | `base-ref` | Baseline branch, tag, or commit SHA; PR base branch, otherwise `main`, if omitted. Invalid refs are rejected before builds or deployment. |
 | `rust-toolchain` | Contract-build Rustup override; does not change pinned native-helper toolchain |
 | `build-command` | Custom shell build command in each revision; replaces default build guarantees |

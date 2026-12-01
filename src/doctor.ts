@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 /**
  * Read-only environment diagnostics for WeighIn.
  *

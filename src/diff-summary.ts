@@ -1,10 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+
 import { contractLabel, type DiffResult } from "./diff";
 
 export type DiffSummaryStatus =
-  | "Regression"
-  | "Improvement"
-  | "Unchanged"
-  | "Unavailable";
+  "Regression" | "Improvement" | "Unchanged" | "Unavailable";
 
 export interface DiffSummaryRow {
   Metric: string;

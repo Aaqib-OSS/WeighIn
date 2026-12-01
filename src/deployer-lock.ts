@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 /**
  * Same-process locking keyed by network and public account.
  * Serializes transaction sequence usage for a caller-supplied shared deployer.

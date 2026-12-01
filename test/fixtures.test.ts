@@ -107,9 +107,9 @@ describe("malformed fixtures produce structured Zod errors", () => {
     expect(result.success).toBe(false);
     if (!result.success) {
       const paths = result.error.issues.map((i) => i.path.join("."));
-      expect(paths.some((p) => p.startsWith("contracts.0.invocations.0.args.0"))).toBe(
-        true,
-      );
+      expect(
+        paths.some((p) => p.startsWith("contracts.0.invocations.0.args.0")),
+      ).toBe(true);
     }
   });
 
@@ -129,7 +129,9 @@ describe("malformed fixtures produce structured Zod errors", () => {
     const result = FixturesSpecSchema.safeParse({ contracts: [] });
     expect(result.success).toBe(false);
     if (!result.success) {
-      const issue = result.error.issues.find((i) => i.path.join(".") === "contracts");
+      const issue = result.error.issues.find(
+        (i) => i.path.join(".") === "contracts",
+      );
       expect(issue).toBeDefined();
       expect(issue?.code).toBe("too_small");
     }
@@ -137,6 +139,8 @@ describe("malformed fixtures produce structured Zod errors", () => {
 
   it("throws with the contracts path when parseFixtures receives an empty contracts array", () => {
     const raw = JSON.stringify({ contracts: [] });
-    expect(() => parseFixtures(raw, "weighin-fixtures.json")).toThrow(/contracts/);
+    expect(() => parseFixtures(raw, "weighin-fixtures.json")).toThrow(
+      /contracts/,
+    );
   });
 });

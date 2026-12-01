@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "purpose": "verifiable WeighIn package build provenance",
-  "source_revision": "980cdb3063f029c3822dabdc5f32a234828e69b2",
+  "source_revision": "6fc58c61d46dfc1e787d4a5fca5cfce5fc4bf334",
   "tools": {
-    "node": "v24.22.1",
-    "npm": "unavailable"
+    "node": "v22.23.3",
+    "npm": "10.9.9"
   },
   "inputs": [
     {
       "path": "action.yml",
-      "sha256": "cd4b2fd01a24a6a8bacc9e86222b1e49d3a401f96e76316637402e8d4534c99b"
+      "sha256": "ceae2011a92517248a0e9fe3423d27429d26b4d66400ef29cb723abf2071b1e5"
     },
     {
       "path": "bundled/comment-action.js",
@@ -17,7 +17,7 @@
     },
     {
       "path": "bundled/index.js",
-      "sha256": "a6103d7546c89ed6ab962844f4bd5dbe44fa8f48f36ee87f8f07f3d2740635fa"
+      "sha256": "f4cfc65928f81fbb4c280c31ffda13f49f2db657c8a0871d50cdbf85957cc7c4"
     },
     {
       "path": "native/simulation/Cargo.lock",
@@ -45,7 +45,7 @@
     },
     {
       "path": "src/action.ts",
-      "sha256": "b9fb9aea9049d5e2b642654428c108b8fea9c0768f3150f3f0c901208dba15c3"
+      "sha256": "d1d3a2a389a967bcf28184434c8737b9c60cd9218c508667d4432df5fd4a9dc5"
     },
     {
       "path": "src/atomic-file.ts",
@@ -61,7 +61,7 @@
     },
     {
       "path": "src/build.ts",
-      "sha256": "e8fb179a6feda409745abbf13cad3ef91642a22cf946f172912fb5a4c16312b7"
+      "sha256": "ab38ebb078a45f0b5240a38225f056fef68973d2cf6a8c004d638901d3b0374a"
     },
     {
       "path": "src/cancellation.ts",
@@ -69,7 +69,7 @@
     },
     {
       "path": "src/cli.ts",
-      "sha256": "c43842858253c0fba67ad5096abbe80de124ccad0db5c0d3adf2f12bee908f92"
+      "sha256": "ff764329caee7d5bb6214c229742e52bc844f8359ec9eafae904050e9a21d43e"
     },
     {
       "path": "src/comment-action.ts",
@@ -81,7 +81,7 @@
     },
     {
       "path": "src/config.ts",
-      "sha256": "d55f9d3da3bbfd8647dc50e8a20fd731efce612d4d72e7151d483c46cc7ed129"
+      "sha256": "466f08e9b16b2d4ac40316b7c5fe50c6cdb74444152333677f240b58d16098ac"
     },
     {
       "path": "src/dependency-inventory.ts",
@@ -93,19 +93,19 @@
     },
     {
       "path": "src/deployer-lock.ts",
-      "sha256": "30d797ac6dc9cb4c3f2407c8386f29cfe39a83c3af23136270bfa7329245258e"
+      "sha256": "3cbb7b37ebf3e5c486628de9358dad5c878c5d8eab8d94e0b26da9197892e9b7"
     },
     {
       "path": "src/diff-summary.ts",
-      "sha256": "ecd28926028db3c17d0f1ffa0e5529a42ddd92f24c10a895d145a0460e686016"
+      "sha256": "5cafc16a65ade893c7a104311e0b2ec0069d9347621f8778469c895da843328b"
     },
     {
       "path": "src/diff.ts",
-      "sha256": "89f02678abc3ab845f5ee6ef8042108b5ec550f4c10f1bf03d428347bf26a51b"
+      "sha256": "f2e6fc0db67c76e0922bbbe855ce016ba1b23e0ad56cb6ed4c7b1c4178965572"
     },
     {
       "path": "src/doctor.ts",
-      "sha256": "8855806988fe23f4421788350b65cf8672bd47b88f6e20e3d882511b359938b6"
+      "sha256": "78de4b6b0ac71bbb20fec5c368ccca87edbc067f067e8216da3926861a6269b8"
     },
     {
       "path": "src/endpoint.ts",
@@ -117,11 +117,11 @@
     },
     {
       "path": "src/identity.ts",
-      "sha256": "5160b9cedd9a1903772c1f792112484525f6bd950834f4cc4f23ab590eb7a6a9"
+      "sha256": "b91f1c8bb0be019617c96547efa1f05e00cd61863cbc58caaef4a46db4fa2b15"
     },
     {
       "path": "src/measurement.ts",
-      "sha256": "3ca52b782ed250310cc86f5d5c4d843531ecb21c14b35a24cf606b5b9c8d8b03"
+      "sha256": "a1f65c46caa4c622e5653b59c86bb81f78887cbd28083a21cb5f3b0e53cecf5d"
     },
     {
       "path": "src/network.ts",
@@ -149,7 +149,7 @@
     },
     {
       "path": "src/record-schema.ts",
-      "sha256": "d83d191c8974f71544e166fe1289e16403b0f1652b1b61cd65fa8c01e60c3cc9"
+      "sha256": "1dfec9162fabf260cca83d270f39bf1df960d04a3b735e87f35c37cc7c7a47a7"
     },
     {
       "path": "src/report.ts",
@@ -165,15 +165,15 @@
     },
     {
       "path": "src/simulation.ts",
-      "sha256": "a2cbd604086113f6d5afb23c9a57d21e612b4e71cd7a8ec31101447c0b7e6870"
+      "sha256": "8edd250502ef65940457ddc9921fb57962e1f92adb75a61514185459591750bc"
     },
     {
       "path": "src/source-account.ts",
-      "sha256": "df9961b35fec80598356b1c3cc89b3c7bee53a33622b71b8cf2fecc5a8b61bf0"
+      "sha256": "53c96d010308a4739d4d1107e74a89ac5447b544c06993cefafcdf243b9928c0"
     },
     {
       "path": "src/threshold.ts",
-      "sha256": "8c47861eea813eeeb2b64d7404820964b8bbfb4786ef1421057cb88113e4ef75"
+      "sha256": "1683bf717ed2c1341056cf0baa226ddd479d65bec23dfbb4e4d729d8ca0a2c08"
     }
   ]
 }

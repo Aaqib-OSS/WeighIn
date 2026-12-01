@@ -51916,6 +51916,11 @@ function contractMap(contracts) {
   const validated = validateMeasurementRecords(contracts);
   const result = /* @__PURE__ */ new Map();
   validated.forEach((contract, index) => {
+    if (contract.schema_version !== void 0 && contract.benchmarks.length === 0) {
+      throw new Error(
+        `Contract record has zero benchmark cases: ${contractLabel(contract)}`
+      );
+    }
     const key = resolveContractIdentityKey(contract, index);
     result.set(key, contract);
   });
@@ -52424,6 +52429,26 @@ function formatZodIssueMessage(issue2) {
   }
   if (issue2.code === "invalid_value" && "values" in issue2 && Array.isArray(issue2.values)) {
     return "Invalid option";
+  }
+  if (issue2.code === "invalid_union" && "errors" in issue2) {
+    const inner = issue2.errors.flatMap((branch) => Array.isArray(branch) ? branch : [branch]).filter(
+      (entry) => !!entry && typeof entry === "object"
+    );
+    const preferred = inner.find(
+      (entry) => entry.code === "custom" && entry.message !== void 0 && !/^invalid/i.test(entry.message)
+    ) ?? inner.find(
+      (entry) => entry.code === "custom" && entry.message !== void 0 && entry.message.length > 0
+    );
+    if (preferred?.message) return preferred.message;
+    const bound = inner.find(
+      (entry) => entry.code === "too_small" && typeof entry === "object"
+    );
+    if (bound)
+      return formatZodIssueMessage(bound);
+    const firstMeaningful = inner.find(
+      (entry) => entry.code !== "invalid_type" && entry.message
+    );
+    if (firstMeaningful?.message) return firstMeaningful.message;
   }
   if (issue2.code === "too_small" && issue2.origin === "number" && issue2.minimum === 0) {
     return "Number must be >= 0";
@@ -71006,7 +71031,7 @@ function parseDeploymentTimeoutSeconds(raw) {
 function validateDeploymentTimeoutSeconds(seconds) {
   if (!Number.isSafeInteger(seconds) || seconds < MIN_DEPLOYMENT_TIMEOUT_SECONDS || seconds > MAX_DEPLOYMENT_TIMEOUT_SECONDS) {
     throw new Error(
-      `deployment timeout must be an integer between ${MIN_DEPLOYMENT_TIMEOUT_SECONDS} and ${MAX_DEPLOYMENT_TIMEOUT_SECONDS} seconds`
+      `deployment-timeout-seconds must be an integer between ${MIN_DEPLOYMENT_TIMEOUT_SECONDS} and ${MAX_DEPLOYMENT_TIMEOUT_SECONDS} seconds`
     );
   }
 }
@@ -71120,6 +71145,8 @@ function toScVal(arg) {
     case "i32":
       return types.ScVal.scvI32(val);
     case "bool":
+      if (typeof val !== "boolean")
+        throw new Error("Invalid value for bool: must be true or false");
       return types.ScVal.scvBool(val);
     case "u64":
     case "i64":
@@ -71507,6 +71534,11 @@ async function ensureContractDeployed(options) {
   }
   const probe = await probeContractInstance(server, options.contractId);
   if (probe.deployed) {
+    if (options.requireFreshDeployment) {
+      throw new Error(
+        `Contract ${options.contractId} is already deployed on the network; refusing to run setup invocations against pre-existing state`
+      );
+    }
     const minTtlLedgers = options.minTtlLedgers ?? DEFAULT_MIN_CONTRACT_TTL_LEDGERS;
     assertReusableTtl({
       label: "instance",
@@ -71587,6 +71619,178 @@ async function ensureContractDeployed(options) {
     return_xdr: result.toXDR("base64")
   };
 }
+function assertSupportedSetupAuthorization(prepared, phase) {
+  const operations = prepared.operations;
+  if (!Array.isArray(operations)) return;
+  for (const op of operations) {
+    if (!op || typeof op !== "object" || op.type !== "invokeHostFunction") {
+      continue;
+    }
+    const authEntries = op.auth;
+    if (!Array.isArray(authEntries)) continue;
+    for (const entry of authEntries) {
+      const credSwitch = typeof entry?.credentials === "function" ? entry.credentials()?.switch?.()?.name : void 0;
+      if (credSwitch !== void 0 && credSwitch !== "sorobanCredentialsSourceAccount") {
+        throw new Error(
+          `${phase} requires unsupported authorization (${credSwitch}); standalone committed setup supports only deployer source-account authorization`
+        );
+      }
+    }
+  }
+}
+async function waitForSetupTransaction(server, txHash, signal) {
+  for (let i = 0; i < 30; i++) {
+    if (signal?.aborted) {
+      throw signal.reason || new Error("Transaction confirmation cancelled");
+    }
+    const tx = await server.getTransaction(txHash);
+    if (tx.status !== "NOT_FOUND") {
+      return tx;
+    }
+    await waitForTransactionPoll(TRANSACTION_POLL_INTERVAL_MS, signal);
+  }
+  throw new Error(`Transaction ${txHash} not found after 30 seconds`);
+}
+async function submitSetupAndConfirmWithHash(server, prepared, phase, rpcUrl, signal) {
+  if (signal?.aborted) {
+    throw signal.reason || new Error(`${phase} cancelled`);
+  }
+  let submission;
+  try {
+    submission = await server.sendTransaction(prepared);
+  } catch (err) {
+    if (signal?.aborted) {
+      throw signal.reason || new Error(`${phase} cancelled`);
+    }
+    throw new Error(
+      `${phase} submission failed at ${safeEndpoint(rpcUrl)}: ${scrubEndpoint(String(err?.message ?? err), rpcUrl)}`
+    );
+  }
+  const status = submission?.status;
+  if (status === "ERROR") {
+    throw new Error(
+      `${phase} submission was rejected (status=ERROR, hash=${hashLabel(submission?.hash)})`
+    );
+  }
+  if (status === "TRY_AGAIN_LATER") {
+    throw new Error(
+      `${phase} submission was temporarily rejected (status=TRY_AGAIN_LATER, hash=${hashLabel(submission?.hash)})`
+    );
+  }
+  if (status !== "PENDING" && status !== "DUPLICATE") {
+    throw new Error(
+      `${phase} submission returned an invalid response: unrecognized status "${String(submission?.status)}"`
+    );
+  }
+  if (!isTransactionHash(submission.hash)) {
+    throw new Error(
+      `${phase} submission returned an invalid response (status=${status}): missing or invalid transaction hash`
+    );
+  }
+  const confirmed = await waitForSetupTransaction(
+    server,
+    submission.hash,
+    signal
+  );
+  if (confirmed.status !== rpc_exports.Api.GetTransactionStatus.SUCCESS) {
+    throw new Error(
+      `${phase} transaction ${submission.hash} did not succeed (status=${confirmed.status})`
+    );
+  }
+  return {
+    confirmed,
+    txHash: submission.hash
+  };
+}
+async function commitSetupInvocations(options) {
+  const {
+    server,
+    deployer,
+    contractId,
+    logicalId,
+    setupInvocations,
+    setupResults,
+    rpcUrl,
+    signal
+  } = options;
+  const receipts = [];
+  for (let i = 0; i < setupInvocations.length; i++) {
+    const setupCall = setupInvocations[i];
+    const stepLabel = setupCall.id ? `${setupCall.id} (${setupCall.function_name})` : `#${i + 1} (${setupCall.function_name})`;
+    const phase = `setup invocation ${stepLabel} on ${logicalId}`;
+    if (signal?.aborted) {
+      throw signal.reason || new Error(`${phase} cancelled`);
+    }
+    const argsSc = setupCall.args.map((arg) => {
+      if (!("binding" in arg)) return toScVal(arg);
+      if (!setupResults) {
+        throw new Error(
+          `Setup bindings are not available in this setup path: ${setupCall.function_name} binds "${arg.binding.contract}"`
+        );
+      }
+      return resolveBinding(
+        arg.binding,
+        arg.type.toLowerCase(),
+        setupResults.get(arg.binding.contract)
+      );
+    });
+    let account;
+    try {
+      account = await server.getAccount(deployer.publicKey());
+    } catch (err) {
+      if (signal?.aborted) {
+        throw signal.reason || new Error(`${phase} cancelled`);
+      }
+      throw new Error(
+        `${phase} failed to load deployer account at ${sanitizeEndpoint(rpcUrl)}: ${redactEndpointSecrets(String(err?.message ?? err), rpcUrl)}`
+      );
+    }
+    const setupTx = new TransactionBuilder(account, {
+      fee: "1000000",
+      networkPassphrase: SUPPORTED_NETWORK_PASSPHRASE
+    }).addOperation(
+      Operation.invokeContractFunction({
+        contract: contractId,
+        function: setupCall.function_name,
+        args: argsSc
+      })
+    ).setTimeout(30).build();
+    let prepared;
+    try {
+      prepared = await server.prepareTransaction(setupTx);
+    } catch (err) {
+      if (signal?.aborted) {
+        throw signal.reason || new Error(`${phase} cancelled`);
+      }
+      throw new Error(
+        `${phase} preparation failed at ${sanitizeEndpoint(rpcUrl)}: ${redactEndpointSecrets(String(err?.message ?? err), rpcUrl)}`
+      );
+    }
+    assertSupportedSetupAuthorization(prepared, phase);
+    prepared.sign(deployer);
+    const { confirmed, txHash } = await submitSetupAndConfirmWithHash(
+      server,
+      prepared,
+      phase,
+      rpcUrl,
+      signal
+    );
+    const returnXdr = confirmed.returnValue instanceof types.ScVal ? confirmed.returnValue.toXDR("base64") : void 0;
+    const ledger = typeof confirmed.ledger === "number" ? confirmed.ledger : void 0;
+    console.log(
+      `Committed ${phase} (tx=${txHash}${ledger !== void 0 ? `, ledger=${ledger}` : ""})`
+    );
+    receipts.push({
+      step: i,
+      ...setupCall.id !== void 0 ? { id: setupCall.id } : {},
+      function_name: setupCall.function_name,
+      tx_hash: txHash,
+      ...ledger !== void 0 ? { ledger } : {},
+      ...returnXdr !== void 0 ? { return_xdr: returnXdr } : {}
+    });
+  }
+  return receipts;
+}
 async function buildInvocationTransaction(options) {
   const { server, sourceAccount, contractId, invocation } = options;
   if (options.signal?.aborted) {
@@ -71655,8 +71859,7 @@ function resolveWasmPath(fixturesDir, declaredWasmPath, options) {
     }
   }
   throw new Error(
-    `WASM not found: ${wasmPath}
-Build the contract before running measurements.`
+    `WASM file not found at path: ${wasmPath}. Did you run 'stellar contract build'? WASM not found`
   );
 }
 function validateWasmArtifact(fixturesDir, declaredWasmPath, options) {
@@ -71685,6 +71888,31 @@ function validateWasmArtifact(fixturesDir, declaredWasmPath, options) {
     fs5.closeSync(fd);
   }
   return { resolvedPath };
+}
+function preflightSetupArguments(fixtureId, contracts) {
+  const errors = [];
+  for (const contract of contracts) {
+    const contractLabel2 = contract.logical_id ?? (contract.id ? `id:${contract.id}` : `wasm:${contract.wasm_path}`);
+    (contract.setup_invocations ?? []).forEach((setup, setupIndex) => {
+      const stepLabel = setup.id ? `id:${setup.id}` : `setup[${setupIndex}]`;
+      setup.args.forEach((arg, argIndex) => {
+        if ("binding" in arg) return;
+        try {
+          toScVal(arg);
+        } catch (err) {
+          errors.push(
+            `[${fixtureId} / ${contractLabel2} / ${stepLabel} (${setup.function_name}) arg ${argIndex}] ${err instanceof Error ? err.message : String(err)}`
+          );
+        }
+      });
+    });
+  }
+  if (errors.length > 0) {
+    throw new Error(
+      `Preflight validation failed for configured setup invocations:
+${errors.join("\n")}`
+    );
+  }
 }
 function preflightContractArtifacts(fixturesDir, contracts, fixtureId, options) {
   const resolvedPaths = /* @__PURE__ */ new Map();
@@ -71751,6 +71979,7 @@ async function measureWithKeyFile(opts, keyFile) {
     fixturesSpec.fixture_id,
     fixturesSpec.contracts
   );
+  preflightSetupArguments(fixturesSpec.fixture_id, fixturesSpec.contracts);
   const resolvedWasmPaths = preflightContractArtifacts(
     fixturesDir,
     fixturesSpec.contracts,
@@ -71782,7 +72011,9 @@ async function measureWithKeyFile(opts, keyFile) {
     const wasmSha256 = wasmHash.toString("hex");
     console.log(`WASM: ${wasmPath}`);
     console.log(`WASM SHA256: ${wasmSha256}`);
-    const salt = crypto3.createHash("sha256").update(wasmHash).digest();
+    const setupInvocations = contractSpec.setup_invocations ?? [];
+    const hasSetupInvocations = setupInvocations.length > 0;
+    const salt = hasSetupInvocations ? crypto3.randomBytes(32) : crypto3.createHash("sha256").update(wasmHash).digest();
     const contractId = calculateContractId(deployer.publicKey(), salt);
     console.log(`Contract ID: ${contractId}`);
     let receipt;
@@ -71798,8 +72029,21 @@ async function measureWithKeyFile(opts, keyFile) {
         rpcUrl: effectiveRpcUrl,
         deploymentTimeoutSeconds: opts.deploymentTimeoutSeconds,
         signal: opts.signal,
-        minTtlLedgers: opts.minTtlLedgers
+        minTtlLedgers: opts.minTtlLedgers,
+        requireFreshDeployment: hasSetupInvocations
       });
+      if (hasSetupInvocations) {
+        await commitSetupInvocations({
+          server,
+          deployer,
+          contractId,
+          logicalId: contractSpec.logical_id,
+          setupInvocations,
+          setupResults,
+          rpcUrl: effectiveRpcUrl,
+          signal: opts.signal
+        });
+      }
     } catch (err) {
       const aborted2 = dependentsOf(contractSpec, setupOrder);
       if (opts.signal?.aborted || aborted2.length === 0) throw err;

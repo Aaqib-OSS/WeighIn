@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 
-import { z } from "zod";
+import { z } from "zod/v4";
 import { METRIC_KEYS } from "./diff";
 
 // ---------------------------------------------------------------------------
@@ -302,6 +302,40 @@ function formatZodIssueMessage(issue: z.ZodError["issues"][number]): string {
     Array.isArray(issue.values)
   ) {
     return "Invalid option";
+  }
+  if (issue.code === "invalid_union" && "errors" in issue) {
+    // zod v4 nests per-branch issues; surface the most specific message
+    // (e.g. an explicit "Unsupported threshold rule" refinement, or a
+    // numeric bound violation) instead of the generic "Invalid input".
+    const inner = (issue.errors as unknown[])
+      .flatMap((branch) => (Array.isArray(branch) ? branch : [branch]))
+      .filter(
+        (entry): entry is { code?: string; message?: string } =>
+          !!entry && typeof entry === "object",
+      );
+    const preferred =
+      inner.find(
+        (entry) =>
+          entry.code === "custom" &&
+          entry.message !== undefined &&
+          !/^invalid/i.test(entry.message),
+      ) ??
+      inner.find(
+        (entry) =>
+          entry.code === "custom" &&
+          entry.message !== undefined &&
+          entry.message.length > 0,
+      );
+    if (preferred?.message) return preferred.message;
+    const bound = inner.find(
+      (entry) => entry.code === "too_small" && typeof entry === "object",
+    );
+    if (bound)
+      return formatZodIssueMessage(bound as z.ZodError["issues"][number]);
+    const firstMeaningful = inner.find(
+      (entry) => entry.code !== "invalid_type" && entry.message,
+    );
+    if (firstMeaningful?.message) return firstMeaningful.message;
   }
   if (
     issue.code === "too_small" &&

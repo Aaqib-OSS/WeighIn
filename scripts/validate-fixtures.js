@@ -2,7 +2,7 @@
 
 const fs = require("node:fs");
 const path = require("node:path");
-const { FixturesSpecSchema, formatZodError } = require("../dist/measurement");
+const { FixturesSpecSchema, formatZodError } = require("../dist/config");
 
 function printHelp() {
   console.log(

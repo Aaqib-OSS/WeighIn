@@ -6313,6 +6313,2862 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/cspell-bundled-dicts@8.19.4",
+      "name": "@cspell/cspell-bundled-dicts",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/cspell-bundled-dicts@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d9945c64ffe7709e6af79de8f22f91d1f6fcfb5e0f0ede5479f50d32b159647bdf4c8d23ba400048e41e2d8f964fa01266fe8281b3eb02901d6e9a72f4569761"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/cspell-bundled-dicts/-/cspell-bundled-dicts-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/cspell-bundled-dicts"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-2ZRcZP/ncJ5q953o8i+R0fb8+14PDt5UefUNMrFZZHvfTI0jukAASOQeLY+WT6ASZv6CgbPrApAdbppy9FaXYQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/cspell-bundled-dicts/-/cspell-bundled-dicts-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/cspell-json-reporter@8.19.4",
+      "name": "@cspell/cspell-json-reporter",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/cspell-json-reporter@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a4e954b4b526b8375320e8434ef5b1c6d6b45a6f11083fe9d55d2a52a78febf529b356a3048e05584a5115def23014d41de19e48d89c257e57797ef035b01b2d"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/cspell-json-reporter/-/cspell-json-reporter-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/cspell-json-reporter"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-pOlUtLUmuDdTIOhDTvWxxta0Wm8RCD/p1V0qUqeP6/Ups1ajBI4FWEpRFd7yMBTUHeGeSNicJX5XeX7wNbAbLQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/cspell-json-reporter/-/cspell-json-reporter-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/cspell-pipe@8.19.4",
+      "name": "@cspell/cspell-pipe",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/cspell-pipe@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "18d03293eed92c470bd9f08c4f928a669adc76cab72f5798cb77b7f3fb487977db652ed277547915751ee821d7a615564c8b55dfd4efb4b883c0dff68c1b6cf4"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/cspell-pipe/-/cspell-pipe-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/cspell-pipe"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-GNAyk+7ZLEcL2fCMT5KKZprcdsq3L1eYy3e38/tIeXfbZS7Sd1R5FXUe6CHXphVWTItV39TvtLiDwN/2jBts9A=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/cspell-pipe/-/cspell-pipe-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/cspell-resolver@8.19.4",
+      "name": "@cspell/cspell-resolver",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/cspell-resolver@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4bcbc931896cc744b50fad20957f07d896e3e260fce75f558f263c96eddf9e18f17ec9766c3159bc5dd91cab0b121044f9687ceee2ea2435094226267af1e30e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/cspell-resolver/-/cspell-resolver-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/cspell-resolver"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-S8vJMYlsx0S1D60glX8H2Jbj4mD8519VjyY8lu3fnhjxfsl2bDFZvF3ZHKsLEhBE+Wh87uLqJDUJQiYmevHjDg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/cspell-resolver/-/cspell-resolver-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/cspell-service-bus@8.19.4",
+      "name": "@cspell/cspell-service-bus",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/cspell-service-bus@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ba163ebfccf9262528822cd75b616dfe041fdde5ab8793fdd37ea33760e6d148b0128a46fcf2ec8477038d10d488f7658a1bc0d11a2fac5d300e1e29b5cae3b9"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/cspell-service-bus/-/cspell-service-bus-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/cspell-service-bus"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-uhY+v8z5JiUogizXW2Ft/gQf3eWrh5P9036jN2Dm0UiwEopG/PLshHcDjRDUiPdlihvA0RovrF0wDh4ptcrjuQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/cspell-service-bus/-/cspell-service-bus-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/cspell-types@8.19.4",
+      "name": "@cspell/cspell-types",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/cspell-types@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7a4316b8d94589519fb0a85f8f89e673c24203ed5996dc0983188a803bb062d474f627b7e3445f5c517a6117765535b9ccdee5e05d4f7da01a3e4955cfabad4a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/cspell-types/-/cspell-types-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/cspell-types"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-ekMWuNlFiVGfsKhfj4nmc8JCA+1ZltwJgxiKgDuwYtR09ie340RfXFF6YRd2VTW5zN7l4F1PfaAaPklVz6utSg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/cspell-types/-/cspell-types-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-ada@4.1.1",
+      "name": "@cspell/dict-ada",
+      "version": "4.1.1",
+      "purl": "pkg:npm/%40cspell/dict-ada@4.1.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "13ed185bd46166877ff50cb68317cd6621c98c2605942748ebd6ebd5ebe2410581f32393257d091d72ecefd90e621496d2420d3d551dbdd74405ee8bbba0a319"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-ada/-/dict-ada-4.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-ada"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-E+0YW9RhZod/9Qy2gxfNZiHJjCYFlCdI69br1eviQQWB8yOTJX0JHXLs79kOYhSW0kINPVUdvddEBe6Lu6CjGQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-ada/-/dict-ada-4.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-al@1.1.1",
+      "name": "@cspell/dict-al",
+      "version": "1.1.1",
+      "purl": "pkg:npm/%40cspell/dict-al@1.1.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b03f0609a65eb6040be3e31a24b5ea6f359c4637ca569f31fa9c771ee09a6a2013000b6f8f0510e7f22e6e2ab07ddd5ba08876635ff71203374cb43b43c7b4c1"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-al/-/dict-al-1.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-al"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-sD8GCaZetgQL4+MaJLXqbzWcRjfKVp8x+px3HuCaaiATAAtvjwUQ5/Iubiqwfd1boIh2Y1/3EgM3TLQ7Q8e0wQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-al/-/dict-al-1.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-aws@4.0.17",
+      "name": "@cspell/dict-aws",
+      "version": "4.0.17",
+      "purl": "pkg:npm/%40cspell/dict-aws@4.0.17",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "39171b95359c7651a321b5ab80a17ef0234405088b54a754385a139f428f3640189c571d3cfd26b93e3cf7687b1f85da7e1de3ef6c2a078fe5a10e8db62f44ff"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-aws/-/dict-aws-4.0.17.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-aws"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-ORcblTWcdlGjIbWrgKF+8CNEBQiLVKdUOFoTn0KPNkAYnFcdPP0muT4892h7H4Xafh3j72wqB4/loQ6Nti9E/w=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-aws/-/dict-aws-4.0.17.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-bash@4.2.3",
+      "name": "@cspell/dict-bash",
+      "version": "4.2.3",
+      "purl": "pkg:npm/%40cspell/dict-bash@4.2.3",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "963519a0a1db0eac394b1d2aa4bdaa4d4966926afebe1647fec08dacd68164a4db7608acc04ad29c81758d16c69848ad24dc474475acb99c958274c67d53b563"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-bash/-/dict-bash-4.2.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-bash"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-ljUZoKHbDqw5Sx0qpL2qTUlmkmr+vhZH/sCNrNaBZKTbdgiswErSnIF1jRbGmEitJNxHRHWsuZyVgnTGfVO1Yw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-bash/-/dict-bash-4.2.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-companies@3.2.14",
+      "name": "@cspell/dict-companies",
+      "version": "3.2.14",
+      "purl": "pkg:npm/%40cspell/dict-companies@3.2.14",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "dc47825c48ddea871b28d107b0f1d588726b0ddb89b15a3d8b1af410caf350ee8e5425e52d208ba2c0d4cde00d42276efeee96035967eb7b9127d7c0180287cf"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-companies/-/dict-companies-3.2.14.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-companies"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-3EeCXEjd6ocbKNEHsPHViHJrDduJsVo9ixr0EMrzUO6OVCXlLSCLosDUzeANQidu/u6WA1ln63uRJ9fAGAKHzw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-companies/-/dict-companies-3.2.14.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-cpp@6.0.15",
+      "name": "@cspell/dict-cpp",
+      "version": "6.0.15",
+      "purl": "pkg:npm/%40cspell/dict-cpp@6.0.15",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "37b30a2b796544da019dcca0beb9cb686be68e8e31cd5af915bb4073df8c1461caebf2de4b2481ba9af514cef65c3695488b260447bbb036021c7c2523d25bdb"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-cpp/-/dict-cpp-6.0.15.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-cpp"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-N7MKK3llRNoBncygvrnLaGvmjo4xzVr5FbtAc9+MFGHK6/LeSySBupr1FM72XDaVSIsmBEe7sDYCHHwlI9Jb2w=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-cpp/-/dict-cpp-6.0.15.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-cryptocurrencies@5.0.5",
+      "name": "@cspell/dict-cryptocurrencies",
+      "version": "5.0.5",
+      "purl": "pkg:npm/%40cspell/dict-cryptocurrencies@5.0.5",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "47af2161817faed944e93fddb0e6d2b73379419c3ed1a4018a7017b96095ab0752ed8668d17df7bc631f0a19076a20a8dd9dbe6e47a0a8796ac591784c3deb50"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-cryptocurrencies/-/dict-cryptocurrencies-5.0.5.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-cryptocurrencies"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-R68hYYF/rtlE6T/dsObStzN5QZw+0aQBinAXuWCVqwdS7YZo0X33vGMfChkHaiCo3Z2+bkegqHlqxZF4TD3rUA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-cryptocurrencies/-/dict-cryptocurrencies-5.0.5.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-csharp@4.0.8",
+      "name": "@cspell/dict-csharp",
+      "version": "4.0.8",
+      "purl": "pkg:npm/%40cspell/dict-csharp@4.0.8",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "aa6938e692851d2c5c925e664a56c7c660e2b52b0632593f5f3160b7b7a67932562cd49350afff31b600901351b5fcc1e2e0fba401622a0a4a82d26b4cc467ad"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-csharp/-/dict-csharp-4.0.8.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-csharp"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-qmk45pKFHSxckl5mSlbHxmDitSsGMlk/XzFgt7emeTJWLNSTUK//MbYAkBNRtfzB4uD7pAFiKgpKgtJrTMRnrQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-csharp/-/dict-csharp-4.0.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-css@4.1.2",
+      "name": "@cspell/dict-css",
+      "version": "4.1.2",
+      "purl": "pkg:npm/%40cspell/dict-css@4.1.2",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fb2946a0a770676b153823a753612ae700d9c7e45a557dc7a0ac8d1c61ac16f852c3a222750ead1ff9803ca043a1f5621c9a1608f365925134953afa3031b740"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-css/-/dict-css-4.1.2.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-css"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-+ylGoKdwZ2sVOCOnU2Eq5wDZx+RaVX3HoKyNHGGsFvhSw6IidQ6tH/mAPKBDofViHJoWCPNlklE0lTr6MDG3QA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-css/-/dict-css-4.1.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-dart@2.3.2",
+      "name": "@cspell/dict-dart",
+      "version": "2.3.2",
+      "purl": "pkg:npm/%40cspell/dict-dart@2.3.2",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b1488b5b9eadf607d972ef2247fe44520f8a632443f370a3977ca30c403602956e26f2b51e15febe7e1ee24e187e3a5440c6a0f173b601a461011134f7efebab"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-dart/-/dict-dart-2.3.2.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-dart"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-sUiLW56t9gfZcu8iR/5EUg+KYyRD83Cjl3yjDEA2ApVuJvK1HhX+vn4e4k4YfjpUQMag8XO2AaRhARE09+/rqw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-dart/-/dict-dart-2.3.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-data-science@2.0.17",
+      "name": "@cspell/dict-data-science",
+      "version": "2.0.17",
+      "purl": "pkg:npm/%40cspell/dict-data-science@2.0.17",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e8ab8cd6d5dcd4f44e1aed9526344c224148de57ffd5cdd1785a9b8d5d78f26e70f12c0d55e8f8269ea725ad9feb8c72691e59f8b4914ebe51bc30c9568bcff0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-data-science/-/dict-data-science-2.0.17.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-data-science"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-6KuM1tXc1PROGu2VJjRMIkFI3lf/1c3ReFqbjV148m5w8SwNVej4Jp6nJa2f64xyaR5Z+LSRTr5RvDDJVovP8A=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-data-science/-/dict-data-science-2.0.17.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-django@4.1.7",
+      "name": "@cspell/dict-django",
+      "version": "4.1.7",
+      "purl": "pkg:npm/%40cspell/dict-django@4.1.7",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f782c8c6217f4ad053c439260618b57a8397f43fc1ee093aa5a6c1bc8645874826444014e844aa5365affd17c601176e78c40c3df38991afaf6ed2f8c8abf4a0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-django/-/dict-django-4.1.7.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-django"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-94LIxiF/StBTxDkmBhi1eoOX9D/B7gk6pabBvIZFh0gmREAU6ESqU2Wv/RfGARdueMQMPfOJka+vbtL4yKv0oA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-django/-/dict-django-4.1.7.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-docker@1.1.17",
+      "name": "@cspell/dict-docker",
+      "version": "1.1.17",
+      "purl": "pkg:npm/%40cspell/dict-docker@1.1.17",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "39c9d54c8a4721860a873b4d4f22bc4a10275d37e7aace378551faa74a72d3095cc112177b9ba3e1fd769fbccf7f609e048ec90253e312c5744657f885bcffc5"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-docker/-/dict-docker-1.1.17.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-docker"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-OcnVTIpHIYYKhztNTyK8ShAnXTfnqs43hVH6p0py0wlcwRIXe5uj4f12n7zPf2CeBI7JAlPjEsV0Rlf4hbz/xQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-docker/-/dict-docker-1.1.17.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-dotnet@5.0.15",
+      "name": "@cspell/dict-dotnet",
+      "version": "5.0.15",
+      "purl": "pkg:npm/%40cspell/dict-dotnet@5.0.15",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8f631428f97331e0f2fe69dbd448e6b645fc7ba57365dc3ad10c9feaf3e5a7b599854c30a762c194a396c7bfa10128cfea4e1ad270e99a7efb1bee2ea71bdb64"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-dotnet/-/dict-dotnet-5.0.15.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-dotnet"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-j2MUKPlzMeDy/mnb1EjmtkX8e6VzZdw60Qyf6vPlp7WZhUwwp2LBlKOWx7+hASjP6k4a0nDpmn77G+4upxvbZA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-dotnet/-/dict-dotnet-5.0.15.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-elixir@4.0.8",
+      "name": "@cspell/dict-elixir",
+      "version": "4.0.8",
+      "purl": "pkg:npm/%40cspell/dict-elixir@4.0.8",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0b27e986b6ccca5e0cb39e55cee8fe98d99debddc78c116bf61bd4f81d986c5119a6b139006f845cb6133115ab5dba5db3802e65cbcdddd78cd97541f3404dfd"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-elixir/-/dict-elixir-4.0.8.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-elixir"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-CyfphrbMyl4Ms55Vzuj+mNmd693HjBFr9hvU+B2YbFEZprE5AG+EXLYTMRWrXbpds4AuZcvN3deM2XVB80BN/Q=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-elixir/-/dict-elixir-4.0.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-en-common-misspellings@2.2.6",
+      "name": "@cspell/dict-en-common-misspellings",
+      "version": "2.2.6",
+      "purl": "pkg:npm/%40cspell/dict-en-common-misspellings@2.2.6",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "44c3a608f389b817dc0bc2152ca8ecf5aaacb232ca9a1c1523c630ff18049cef6dad60225331126acb03013136dbdc6a8b5b1db512083061f2bb19642fbe578e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-en-common-misspellings/-/dict-en-common-misspellings-2.2.6.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-en-common-misspellings"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-RMOmCPOJuBfcC8IVLKjs9aqssjLKmhwVI8Yw/xgEnO9trWAiUzESassDATE229xqi1sdtRIIMGHyuxlkL75Xjg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-en-common-misspellings/-/dict-en-common-misspellings-2.2.6.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-en-gb@1.1.33",
+      "name": "@cspell/dict-en-gb",
+      "version": "1.1.33",
+      "purl": "pkg:npm/%40cspell/dict-en-gb@1.1.33",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b4a49251ff4124457e189400606c397bea2e8447b665713adb44bb04b29edd99a99e394d1bd26a96768186420cc4a9cd1642d8d813ff100473c37d406673afe2"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-en-gb/-/dict-en-gb-1.1.33.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-en-gb"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-tKSSUf9BJEV+GJQAYGw5e+ouhEe2ZXE620S7BLKe3ZmpnjlNG9JqlnaBhkIMxKnNFkLY2BP/EARzw31AZnOv4g=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-en-gb/-/dict-en-gb-1.1.33.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-en_us@4.4.43",
+      "name": "@cspell/dict-en_us",
+      "version": "4.4.43",
+      "purl": "pkg:npm/%40cspell/dict-en_us@4.4.43",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "44ad337c55d23e2d06ff3995f58814852db1c3d79357ff03b50fa8b8b222459f1e8d646ddb3840a27bb9762faa988873850eb67e0eddded333dd6c11cbcdb224"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-en_us/-/dict-en_us-4.4.43.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-en_us"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-RK0zfFXSPi0G/zmV9YgUhS2xw9eTV/8DtQ+ouLIiRZ8ejWRt2zhAonu5di+qmIhzhQ62fg7d3tMz3WwRy82yJA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-en_us/-/dict-en_us-4.4.43.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-filetypes@3.0.18",
+      "name": "@cspell/dict-filetypes",
+      "version": "3.0.18",
+      "purl": "pkg:npm/%40cspell/dict-filetypes@3.0.18",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c94ed1283ff1d485a60cbcd67a222d330815fba6d4714fda7f6dee4b4fae1a21546ec635a9657f0f8af194000ee99ee7a37276cfc6993a46083af52b26ad1173"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-filetypes/-/dict-filetypes-3.0.18.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-filetypes"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-yU7RKD/x1IWmDLzWeiItMwgV+6bUcU/af23uS0+uGiFUbsY1qWV/D4rxlAAO6Z7no3J2z8aZOkYIOvUrJq0Rcw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-filetypes/-/dict-filetypes-3.0.18.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-flutter@1.1.1",
+      "name": "@cspell/dict-flutter",
+      "version": "1.1.1",
+      "purl": "pkg:npm/%40cspell/dict-flutter@1.1.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5253b345c1f6b4d6c585998724de3c65aff6fcc11d44797604c902599058b3edf46fdd665af05fcda378209414edd519b68c0a6b254817d173bcb66d66891ce4"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-flutter/-/dict-flutter-1.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-flutter"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-UlOzRcH2tNbFhZmHJN48Za/2/MEdRHl2BMkCWZBYs+30b91mWvBfzaN4IJQU7dUZtowKayVIF9FzvLZtZokc5A=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-flutter/-/dict-flutter-1.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-fonts@4.0.6",
+      "name": "@cspell/dict-fonts",
+      "version": "4.0.6",
+      "purl": "pkg:npm/%40cspell/dict-fonts@4.0.6",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "691ff472c634d5d35bd00d6dc3f52637daca807aee531b18b2f5eee9895204916eeb4b36e922abfe4d68e0b6afa474d0fa5ce795832a02fbb11a4138165962ab"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-fonts/-/dict-fonts-4.0.6.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-fonts"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-aR/0csY01dNb0A1tw/UmN9rKgHruUxsYsvXu6YlSBJFu60s26SKr/k1o4LavpHTQ+lznlYMqAvuxGkE4Flliqw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-fonts/-/dict-fonts-4.0.6.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-fsharp@1.1.1",
+      "name": "@cspell/dict-fsharp",
+      "version": "1.1.1",
+      "purl": "pkg:npm/%40cspell/dict-fsharp@1.1.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8a686cd2ef3bc04038fdc6238334b4b40c9a269c06eefc2d0bc5323056f0a66b70fbf6e0b2cfa8b0d7f2aa1611c92fde8550962f5ec4c31d943e47b18cac9a04"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-fsharp/-/dict-fsharp-1.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-fsharp"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-imhs0u87wEA4/cYjgzS0tAyaJpwG7vwtC8UyMFbwpmtw+/bgss+osNfyqhYRyS/ehVCWL17Ewx2UPkexjKyaBA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-fsharp/-/dict-fsharp-1.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-fullstack@3.2.9",
+      "name": "@cspell/dict-fullstack",
+      "version": "3.2.9",
+      "purl": "pkg:npm/%40cspell/dict-fullstack@3.2.9",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "762657faeb16e5a678fdbd93d1033f1ff5a5f5a34c6dd3836b526ad11781aff8dace635e5a377e3f2a9e560cddd63a0468763e4809e3adffe2f42c0a77666d59"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-fullstack/-/dict-fullstack-3.2.9.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-fullstack"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-diZX+usW5aZ4/b2T0QM/H/Wl9aNMbdODa1Jq0ReBr/jazmNeWjd+PyqeVgzd1joEaHY+SAnjrf/i9CwKd2ZtWQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-fullstack/-/dict-fullstack-3.2.9.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-gaming-terms@1.1.3",
+      "name": "@cspell/dict-gaming-terms",
+      "version": "1.1.3",
+      "purl": "pkg:npm/%40cspell/dict-gaming-terms@1.1.3",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "84b1b377f7fe297e41ff9631017b908b80d811fbba20ab9db4d14efcd8a66b724b5c3fbc5e7f9dd2ae9575a071916561198973a30f68f9d71ef92f6636d82932"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-gaming-terms/-/dict-gaming-terms-1.1.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-gaming-terms"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-hLGzd/f+KX5B/5YxAXuQi4DYEfu6IKudtNFO/Nima3JLXD+8Xn+d0q6VdaBxkWVhGYlzow9o+dce+S9mNtgpMg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-gaming-terms/-/dict-gaming-terms-1.1.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-git@3.1.1",
+      "name": "@cspell/dict-git",
+      "version": "3.1.1",
+      "purl": "pkg:npm/%40cspell/dict-git@3.1.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5efb865588fd604bb81339edab2847f17953472cb9ec2ea3f28c6421b5107d1d94633c591803fbed71e5eea63b782ff8d2bfe1683c2705a71cc8547a0519940a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-git/-/dict-git-3.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-git"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-XvuGVYj9YEu4EzntqyhH8XlTRyy57C6j8oxkIbUQfR2UYzxZGAP77XHl7qY7eC/40r/haDwnBaccyFR6BRmUCg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-git/-/dict-git-3.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-golang@6.0.29",
+      "name": "@cspell/dict-golang",
+      "version": "6.0.29",
+      "purl": "pkg:npm/%40cspell/dict-golang@6.0.29",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1190a07f1aebe653e76102e64af07a62da5fa0316dd8a2b1003e29a6adb11922200c55c017b32fe1da225c815441aca70812047c0325ddffee0dfac8528e1fc9"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-golang/-/dict-golang-6.0.29.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-golang"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-EZCgfxrr5lPnYQLmSvB6YtpfoDFt2KKxAD4ppq2xGSIgDFXAF7Mv4doiXIFUQaynCBIEfAMl3f/uDfrIUo4fyQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-golang/-/dict-golang-6.0.29.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-google@1.0.9",
+      "name": "@cspell/dict-google",
+      "version": "1.0.9",
+      "purl": "pkg:npm/%40cspell/dict-google@1.0.9",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6e22fae4f3aa89a958d22e20e9cae3ee947a2670646ec3e8bc1d960d8923dc7e13b82fd05efecfbb9a5d3f1794240e934821c8ed3e6dc2c3b85525724710fd08"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-google/-/dict-google-1.0.9.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-google"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-biL65POqialY0i4g6crj7pR6JnBkbsPovB2WDYkj3H4TuC/QXv7Pu5pdPxeUJA6TSCHI7T5twsO4VSVyRxD9CA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-google/-/dict-google-1.0.9.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-haskell@4.0.6",
+      "name": "@cspell/dict-haskell",
+      "version": "4.0.6",
+      "purl": "pkg:npm/%40cspell/dict-haskell@4.0.6",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "89bf12039aa07ed131a583635a1a58220bc3b19ff4c2f28ac523fe92e4a491a939db488fbd326e984a4813ea8f726250a3837374a30df2711f69e722e0e70501"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-haskell/-/dict-haskell-4.0.6.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-haskell"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-ib8SA5qgftExpYNjWhpYIgvDsZ/0wvKKxSP+kuSkkak520iPvTJumEpIE+qPcmJQo4NzdKMN8nEfaeci4OcFAQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-haskell/-/dict-haskell-4.0.6.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-html-symbol-entities@4.0.5",
+      "name": "@cspell/dict-html-symbol-entities",
+      "version": "4.0.5",
+      "purl": "pkg:npm/%40cspell/dict-html-symbol-entities@4.0.5",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e36f5a9530f8704d05230a4cb9cbd2377e4b77cec70b2b8cf2617bdf5294e519b825ed921ba866571ee7901b0bcab987dec42e91372bd466a266c88483cb2f3c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-html-symbol-entities/-/dict-html-symbol-entities-4.0.5.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-html-symbol-entities"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-429alTD4cE0FIwpMucvSN35Ld87HCyuM8mF731KU5Rm4Je2SG6hmVx7nkBsLyrmH3sQukTcr1GaiZsiEg8svPA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-html-symbol-entities/-/dict-html-symbol-entities-4.0.5.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-html@4.0.16",
+      "name": "@cspell/dict-html",
+      "version": "4.0.16",
+      "purl": "pkg:npm/%40cspell/dict-html@4.0.16",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f41ebf0a96f961571882c10094ab9dba7d7277838d965612fd989b28b61e6b66a93d1fa5daf41d0119cfacff644ea6bb35435f44a97b9bd15bea4f6b8e29a7a3"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-html/-/dict-html-4.0.16.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-html"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-9B6/Cpb5YVcYgsEAlKudun1yd4ONllYS/ZibKLYea2apPR+l2vQdARnPrP9kTqa7NUNfRKl7m9Fb6k9rjimnow=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-html/-/dict-html-4.0.16.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-java@5.0.12",
+      "name": "@cspell/dict-java",
+      "version": "5.0.12",
+      "purl": "pkg:npm/%40cspell/dict-java@5.0.12",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a8f48d853725ecb189e50a7a54def51fcceabd140ad384b4f13ebb92732af614c0f14ec6d6c4caccb98168338586ad7bbcd5fffab4feadb458a7e079370cdad4"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-java/-/dict-java-5.0.12.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-java"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-qPSNhTcl7LGJ5Qp6VN71H8zqvRQK04S08T67knMq9hTA8U7G1sTKzLmBaDOFhq17vNX/+rT+rbRYp+B5Nwza1A=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-java/-/dict-java-5.0.12.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-julia@1.1.1",
+      "name": "@cspell/dict-julia",
+      "version": "1.1.1",
+      "purl": "pkg:npm/%40cspell/dict-julia@1.1.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5b294947d4d0d9c83077905610e7dd3b7cef0c1f8bee46059b423dbb4b3d8ca1d643ac8a99f29e32353da17c5307122e7e10979bdd922b0c153400bb823bfec8"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-julia/-/dict-julia-1.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-julia"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-WylJR9TQ2cgwd5BWEOfdO3zvDB+L7kYFm0I9u0s9jKHWQ6yKmfKeMjU9oXxTBxIufhCXm92SKwwVNAC7gjv+yA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-julia/-/dict-julia-1.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-k8s@1.0.13",
+      "name": "@cspell/dict-k8s",
+      "version": "1.0.13",
+      "purl": "pkg:npm/%40cspell/dict-k8s@1.0.13",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "10b1a44b5de4ecafcd11f5629814abc554dfa97bce17f2afc63e08eb6631466f1bbc76dfa1782b19a3b1dbc94f88d473f9d9aefb262dbee5db9d444ab586c2ea"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-k8s/-/dict-k8s-1.0.13.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-k8s"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-ELGkS13k7K/NEfVimBSrxVTfqXvOF/Kvxj4I62YxRm8bvHbfoXgrGaOx28lPiNRz+dmu+yYtvuXbnURKtYbC6g=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-k8s/-/dict-k8s-1.0.13.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-kotlin@1.1.1",
+      "name": "@cspell/dict-kotlin",
+      "version": "1.1.1",
+      "purl": "pkg:npm/%40cspell/dict-kotlin@1.1.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "277373cdf826c51bc478e7b7a945e7489402777f22fdda45f7fb77aaeb9687a81733e92bb005cfef9758d42cc3992f26ac902505d5417805b97806530fc83ce9"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-kotlin/-/dict-kotlin-1.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-kotlin"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-J3NzzfgmxRvEeOe3qUXnSJQCd38i/dpF9/t3quuWh6gXM+krsAXP75dY1CzDmS8mrJAlBdVBeAW5eAZTD8g86Q=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-kotlin/-/dict-kotlin-1.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-latex@4.0.4",
+      "name": "@cspell/dict-latex",
+      "version": "4.0.4",
+      "purl": "pkg:npm/%40cspell/dict-latex@4.0.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "61d4d08674c8344126fcb6604f3afd568cf89b374e5c7ed85fe6d216cde19e450709452d5ff9a12a07f5085bd9d1834cd9a7e38507262da47d6c3415c9806fa4"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-latex/-/dict-latex-4.0.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-latex"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-YdTQhnTINEEm/LZgTzr9Voz4mzdOXH7YX+bSFs3hnkUHCUUtX/mhKgf1CFvZ0YNM2afjhQcmLaR9bDQVyYBvpA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-latex/-/dict-latex-4.0.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-lorem-ipsum@4.0.5",
+      "name": "@cspell/dict-lorem-ipsum",
+      "version": "4.0.5",
+      "purl": "pkg:npm/%40cspell/dict-lorem-ipsum@4.0.5",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f5ae1325845c3d63c12a440027fc210aee2e080120bff3b6c40699108d27e32d7f975f18cb1f2904aa085f942e5578e398a1242bb862e52c7222c1fba4510af5"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-lorem-ipsum/-/dict-lorem-ipsum-4.0.5.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-lorem-ipsum"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-9a4TJYRcPWPBKkQAJ/whCu4uCAEgv/O2xAaZEI0n4y1/l18Yyx8pBKoIX5QuVXjjmKEkK7hi5SxyIsH7pFEK9Q=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-lorem-ipsum/-/dict-lorem-ipsum-4.0.5.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-lua@4.0.8",
+      "name": "@cspell/dict-lua",
+      "version": "4.0.8",
+      "purl": "pkg:npm/%40cspell/dict-lua@4.0.8",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3783e480d0ccbbd255b11bbb2414bfdc4fddbdf22d46093dc3981ad9d2aaf89ba93f66379688cd6805458572128786346baa970e7d9c940ea7be76af43f8e32c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-lua/-/dict-lua-4.0.8.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-lua"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-N4PkgNDMu9JVsRu7JBS/3E/dvfItRgk9w5ga2dKq+JupP2Y3lojNaAVFhXISh4Y0a6qXDn2clA6nvnavQ/jjLA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-lua/-/dict-lua-4.0.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-makefile@1.0.5",
+      "name": "@cspell/dict-makefile",
+      "version": "1.0.5",
+      "purl": "pkg:npm/%40cspell/dict-makefile@1.0.5",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e2fad5b7b6c688af11c7df2d7d16d8a38d97a3622cb49900178b4b2c330d40b910f3a9ac0e5612286d590a4f006e0f8474d7050233615c888d3bec3829f94601"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-makefile/-/dict-makefile-1.0.5.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-makefile"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-4vrVt7bGiK8Rx98tfRbYo42Xo2IstJkAF4tLLDMNQLkQ86msDlYSKG1ZCk8Abg+EdNcFAjNhXIiNO+w4KflGAQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-makefile/-/dict-makefile-1.0.5.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-markdown@2.0.18",
+      "name": "@cspell/dict-markdown",
+      "version": "2.0.18",
+      "purl": "pkg:npm/%40cspell/dict-markdown@2.0.18",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "28b452c15af0283cf89fb6e5d97423cef68165b1a0c7940a90fe4e9356f6e3168edd3a57b0b8406c09f5988b6f165236b45e9192df378988d0718a69cb0b9fe5"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-markdown/-/dict-markdown-2.0.18.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-markdown"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-KLRSwVrwKDz4n7bl2XQjzvaBZbGgx5QKkP5Ok1b24xaO3TpXsLhAbAn1mItvFlI2tF6Rkt83iYjQcYppywuf5Q=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-markdown/-/dict-markdown-2.0.18.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-monkeyc@1.1.2",
+      "name": "@cspell/dict-monkeyc",
+      "version": "1.1.2",
+      "purl": "pkg:npm/%40cspell/dict-monkeyc@1.1.2",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e15cf0752515ab2515980280ccc915c156bb024bd28b5975387750af9f0c5aae154783500cef2c5504a26ddd8f331aee5d393126df54c154151e069a553895d5"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-monkeyc/-/dict-monkeyc-1.1.2.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-monkeyc"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-4VzwdSUVqyUVmAKAzMkVwVa7AkvSi1l1OHdQr58MWq4VR4NQDO8sVQSibd2PMxruXTkxJt9UwVQVHgaaVTiV1Q=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-monkeyc/-/dict-monkeyc-1.1.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-node@5.0.9",
+      "name": "@cspell/dict-node",
+      "version": "5.0.9",
+      "purl": "pkg:npm/%40cspell/dict-node@5.0.9",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "84efa06beb9867f580e0eb62304c8ab79ac3525532bb79d731ff0a5447aaab69ac62f00f76574a0461fb94638d83a47facf86fe7745bfb463548b7682b5fbbc1"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-node/-/dict-node-5.0.9.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-node"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-hO+ga+uYZ/WA4OtiMEyKt5rDUlUyu3nXMf8KVEeqq2msYvAPdldKBGH7lGONg6R/rPhv53Rb+0Y1SLdoK1+7wQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-node/-/dict-node-5.0.9.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-npm@5.2.56",
+      "name": "@cspell/dict-npm",
+      "version": "5.2.56",
+      "purl": "pkg:npm/%40cspell/dict-npm@5.2.56",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "56a37f7fded7eb881847bcd55cbbb63cdeade529ba1258d9105a7886d99b38bf6d1aab345d512b97d07d9307da2e5289a9f2d4eaf61cba98d1063a9343aad0e1"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-npm/-/dict-npm-5.2.56.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-npm"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-VqN/f97X64gYR7zVXLu2PN6t5Sm6EljZEFp4htmbOL9tGqs0XVErl9B9kwfaLlKJqfLU6vYcupjRBjqTQ6rQ4Q=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-npm/-/dict-npm-5.2.56.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-php@4.1.3",
+      "name": "@cspell/dict-php",
+      "version": "4.1.3",
+      "purl": "pkg:npm/%40cspell/dict-php@4.1.3",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e35a0ace5eeb2d5aeb55903f1acd044a73fa2a58845fb73e23069a36638bdcf0281dab050d5126205784348cee0dd335d947074fe3252e4026dd0c3f952fc444"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-php/-/dict-php-4.1.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-php"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-41oKzl7rLVrrVZA/Gs0ESnP6KliEX7c+IwaaNmOL3PAoHasFDVEmIFeENIzuDdM12UcHT+MlLkAm3Qw/lS/ERA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-php/-/dict-php-4.1.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-powershell@5.0.17",
+      "name": "@cspell/dict-powershell",
+      "version": "5.0.17",
+      "purl": "pkg:npm/%40cspell/dict-powershell@5.0.17",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9213a821d060291936b1c9ebefcf3ca5fef4c89d53af744676761c00dd0c276bed68d44aa0e4c215cd778175243431f013284c23587da33dcab13d7cd05d9a9b"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-powershell/-/dict-powershell-5.0.17.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-powershell"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-khOoIdBgKRk2scnr7888pf70yJ1Tr3RGdnYcAN0MJ2vtaNRKoOTCFc13gXUkNDHwEyhMI1h9oz3KsT180F2amw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-powershell/-/dict-powershell-5.0.17.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-public-licenses@2.0.17",
+      "name": "@cspell/dict-public-licenses",
+      "version": "2.0.17",
+      "purl": "pkg:npm/%40cspell/dict-public-licenses@2.0.17",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "02c76e9a0837a19e248bffdbd9af9b7a2548b0d640e6d8629b8b78bf79530cb63fe9af1500f9938f30b7636b74c7bcb00bf6f30218b5296fdf83c265c070e08a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-public-licenses/-/dict-public-licenses-2.0.17.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-public-licenses"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-Asdumgg3oZ4ki//b2a+beiVIsNZA5thim4t4v3lTDLY/6a8VAPmTjzC3Y2t0x7ywC/bzAhi1KW/fg8JlwHDgig=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-public-licenses/-/dict-public-licenses-2.0.17.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-python@4.5.3",
+      "name": "@cspell/dict-python",
+      "version": "4.5.3",
+      "purl": "pkg:npm/%40cspell/dict-python@4.5.3",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "236dba1c41095b87e5784d0733145a79c9f370920214ae933aa223a9590e259cda5594d38c4edfa2333e7f95c4080c217f8048996ec754e28cbb8accb736ba64"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-python/-/dict-python-4.5.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-python"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-I226HEEJW4fleE0HMxRaecnzcJICFK6TOqIjqVkOJZzaVZTTjE7fojM+f5XECAwhf4BImW7HVOKMu4rMtza6ZA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-python/-/dict-python-4.5.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-r@2.1.1",
+      "name": "@cspell/dict-r",
+      "version": "2.1.1",
+      "purl": "pkg:npm/%40cspell/dict-r@2.1.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ef529afb229f1b864710c1260f173af9b94591e4d3be029b2806f08b0400b8a977ce9aacd58d2f52dc16d8de1bdcb82648f855dce0d5634cb89b9a1fa83b8a33"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-r/-/dict-r-2.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-r"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-71Ka+yKfG4ZHEMEmDxc6+blFkeTTvgKbKAbwiwQAuKl3zpqs1Y0vUtwW2N4b3LgmSPhV3ODVY0y4m5ofqDuKMw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-r/-/dict-r-2.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-ruby@5.1.4",
+      "name": "@cspell/dict-ruby",
+      "version": "5.1.4",
+      "purl": "pkg:npm/%40cspell/dict-ruby@5.1.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4a5c3574b63fa56e65889e4595ef8c20fa6121d95e66420ce924c3a1708deeccb6f7c19f6df4f7e2c25371265c5f3649557882100be52e9facd5836be83b9636"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-ruby/-/dict-ruby-5.1.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-ruby"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-Slw1dLY/pW5liJ5Fle+MIPphIdleZkIM6STDoXCN7sy298GfbfT34sJTcSZcXzZJVXiCEAvlLp+s1YNr6DuWNg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-ruby/-/dict-ruby-5.1.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-rust@4.1.2",
+      "name": "@cspell/dict-rust",
+      "version": "4.1.2",
+      "purl": "pkg:npm/%40cspell/dict-rust@4.1.2",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3b5147aee99870ef8766d8b77477c13d47670c5908fa76d82b7a7162688cd6cafe1b479b39deaa7219acc12d16b1ce9974454d88f60963f819411ea37d6dee3a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-rust/-/dict-rust-4.1.2.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-rust"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-O1FHrumYcO+HZti3dHfBPUdnDFkI+nbYK3pxYmiM1sr+G0ebOd6qchmswS0Wsc6ZdEVNiPYJY/gZQR6jfW3uOg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-rust/-/dict-rust-4.1.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-scala@5.0.11",
+      "name": "@cspell/dict-scala",
+      "version": "5.0.11",
+      "purl": "pkg:npm/%40cspell/dict-scala@5.0.11",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f83e7df38ed8eb5299d0c0685c9cc132d3977c585ecc46fa4a18ef2652fb6e7af2cb2ea207001fa336f3ece2407be2ab129626f8695557b5b2e059894a0c416a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-scala/-/dict-scala-5.0.11.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-scala"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-+D59847Y61KZ0MBoXJzBMtOXfFhezEb6ShjvJlL7bnryyy6iBwAfozbz7OJAe+KrEpYm+GlVV7Wy4FmJSgxBag=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-scala/-/dict-scala-5.0.11.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-shell@1.2.0",
+      "name": "@cspell/dict-shell",
+      "version": "1.2.0",
+      "purl": "pkg:npm/%40cspell/dict-shell@1.2.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3d572dbd3db6949e3d9e23226a43bcc62798ec42c20338d2aa17a3591edb00c6f9019f45e160c4b3e5dd18c9e854759e5eaecae6b71ea4b3e61096fedfbcf323"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-shell/-/dict-shell-1.2.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-shell"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-PVctvT22lJ49niMiakO8xieY7ELCAzjSqhejWR7bAMb5AZ9F4WDEs+XdGMnoVHWeXq7K5rcepLPmEJb+37zzIw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-shell/-/dict-shell-1.2.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-software-terms@5.4.9",
+      "name": "@cspell/dict-software-terms",
+      "version": "5.4.9",
+      "purl": "pkg:npm/%40cspell/dict-software-terms@5.4.9",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6c1e4bf8e196d05f15b7cde3d1715c3045826c236aaae2e08e54239bf882a758dc622fe941ba832e45c83db20d81b786d2f46a8aee7208f0c50acbf841bea689"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-software-terms/-/dict-software-terms-5.4.9.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-software-terms"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-bB5L+OGW0F8Vt83j0XFcMEWCbCNqquLgjlQjm/iCp1jcYi/pQbqDLkXIPbINgbeG0vRqiu5yCPDFCsv4Qb6miQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-software-terms/-/dict-software-terms-5.4.9.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-sql@2.2.1",
+      "name": "@cspell/dict-sql",
+      "version": "2.2.1",
+      "purl": "pkg:npm/%40cspell/dict-sql@2.2.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a831c5f0ca406027f8a5653c34a6e7546ce4a3130dac5a811f21bf760ae589ce444222803422c42d8b46957e5ab883032e64dfd629c0d1e36dbfbe2dc9127fbe"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-sql/-/dict-sql-2.2.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-sql"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-qDHF8MpAYCf4pWU8NKbnVGzkoxMNrFqBHyG/dgrlic5EQiKANCLELYtGlX5auIMDLmTf1inA0eNtv74tyRJ/vg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-sql/-/dict-sql-2.2.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-svelte@1.0.7",
+      "name": "@cspell/dict-svelte",
+      "version": "1.0.7",
+      "purl": "pkg:npm/%40cspell/dict-svelte@1.0.7",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "84666c1aa3f459dcca91da5e54b062bd1b92373393bcdd37e84066a4ec311fe1536360ee507ede716f9c49a3303a09aae4915275371b4cd165342f0737c96169"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-svelte/-/dict-svelte-1.0.7.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-svelte"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-hGZsGqP0WdzKkdpeVLBivRuSNzOTvN036EBmpOwxH+FTY2DuUH7ecW+cSaMwOgmq5JFSdTcbTNFlNC8HN8lhaQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-svelte/-/dict-svelte-1.0.7.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-swift@2.0.6",
+      "name": "@cspell/dict-swift",
+      "version": "2.0.6",
+      "purl": "pkg:npm/%40cspell/dict-swift@2.0.6",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3e7a4d6eb21b7b1d9aa94d64320c042af0b381b907b63ddd9452cf32a5b5bd29e2a29ed8c5a0d3b6f4d43b8cc0fbeba060010bf942bcbd8ac1c033d38e3bd29c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-swift/-/dict-swift-2.0.6.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-swift"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-PnpNbrIbex2aqU1kMgwEKvCzgbkHtj3dlFLPMqW1vSniop7YxaDTtvTUO4zA++ugYAEL+UK8vYrBwDPTjjvSnA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-swift/-/dict-swift-2.0.6.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-terraform@1.1.4",
+      "name": "@cspell/dict-terraform",
+      "version": "1.1.4",
+      "purl": "pkg:npm/%40cspell/dict-terraform@1.1.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "12b7b8da296f305bd00381a570dd0e2a5aee30f47a12cbda07e8931f38f6c5cf8d24644aeb857bc80a54716acead281388cfef8565cf22c2b738c7e202235d98"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-terraform/-/dict-terraform-1.1.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-terraform"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-Ere42ilvMFvQA4GlcN0OKlruMPR6EsvaB+iTHzj2xc+NJGRK64V7yApUcWrOrSgTiM/vhWXPIsK3OMfiAiNdmA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-terraform/-/dict-terraform-1.1.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-typescript@3.2.3",
+      "name": "@cspell/dict-typescript",
+      "version": "3.2.3",
+      "purl": "pkg:npm/%40cspell/dict-typescript@3.2.3",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cd7875c18b0d9634197d659d48f630421a708ae5b428f5b575277c89d8cc46f483d1a4af5961e85a5accb2665e465e2a3384021008ee6bcf9c8df966e3571006"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-typescript/-/dict-typescript-3.2.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-typescript"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-zXh1wYsNljQZfWWdSPYwQhpwiuW0KPW1dSd8idjMRvSD0aSvWWHoWlrMsmZeRl4qM4QCEAjua8+cjflm41cQBg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-typescript/-/dict-typescript-3.2.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dict-vue@3.0.5",
+      "name": "@cspell/dict-vue",
+      "version": "3.0.5",
+      "purl": "pkg:npm/%40cspell/dict-vue@3.0.5",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "32abad6fc8db33e908732c2e3d008268ae6a4074dd681ca810ed89f4b285cb7b2a01d881a20364ae996a50ad07cb24458027db254823cf737ce6208c7161f424"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dict-vue/-/dict-vue-3.0.5.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dict-vue"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-Mqutb8jbM+kIcywuPQCCaK5qQHTdaByoEO2J9LKFy3sqAdiBogNkrplqUK0HyyRFgCfbJUgjz3N85iCMcWH0JA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dict-vue/-/dict-vue-3.0.5.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/dynamic-import@8.19.4",
+      "name": "@cspell/dynamic-import",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/dynamic-import@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d0b2e0842eb8f928b0412db449ad157c55013d589ad6b372a346d87880e8077e00037ab082e0c1549264b6192999a3f547625e47f566c66268c2e011738654c4"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/dynamic-import/-/dynamic-import-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/dynamic-import"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-0LLghC64+SiwQS20Sa0VfFUBPVia1rNyo0bYeIDoB34AA3qwguDBVJJkthkpmaP1R2JeR/VmxmJowuARc4ZUxA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/dynamic-import/-/dynamic-import-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/filetypes@8.19.4",
+      "name": "@cspell/filetypes",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/filetypes@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0fd84e08cc9f2ad2a38ea40907c17cd0f5ac8c266154608650c883a10a5cb5ad1ef9997cbc7833c1a0b4022e10506061c1811ac071a259477b634e6efd65e235"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/filetypes/-/filetypes-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/filetypes"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-D9hOCMyfKtKjjqQJB8F80PWsjCZhVGCGUMiDoQpcta0e+Zl8vHgzwaC0Ai4QUGBhwYEawHGiWUd7Y05u/WXiNQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/filetypes/-/filetypes-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/strong-weak-map@8.19.4",
+      "name": "@cspell/strong-weak-map",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/strong-weak-map@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3147c56980fc62a55edf64906982c8db8fdb3736a8ca1741205639a55aef328d590af325f0095f23639c057bdc19be5a4b9cfbb02342266d7552ea186cb235cf"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/strong-weak-map/-/strong-weak-map-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/strong-weak-map"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-MUfFaYD8YqVe32SQaYLI24/bNzaoyhdBIFY5pVrvMo1ZCvMl8AlfI2OcBXvcGb5aS5z7sCNCJm11UuoYbLI1zw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/strong-weak-map/-/strong-weak-map-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cspell/url@8.19.4",
+      "name": "@cspell/url",
+      "version": "8.19.4",
+      "purl": "pkg:npm/%40cspell/url@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3dae3be220714be971b002f85e41133c622adc480c2c211bf5a823de101dd9518c4c20296a252f6a64786feb865c83f26cdef4a62171bf3adfa31b06dae20fe8"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@cspell/url/-/url-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/@cspell/url"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-Pa474iBxS+lxsAL4XkETPGIq3EgMLCEb9agj3hAd2VGMTCApaiUvamR4b+uGXIPybN70piFxvzrfoxsG2uIP6A=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/@cspell/url/-/url-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/%40esbuild/aix-ppc64@0.25.6",
       "name": "@esbuild/aix-ppc64",
       "version": "0.25.6",
@@ -11893,6 +14749,48 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/array-timsort@1.0.3",
+      "name": "array-timsort",
+      "version": "1.0.3",
+      "purl": "pkg:npm/array-timsort@1.0.3",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ffedc644bedd0c01847cce93b1e424fd4fa68b5f1353632cf48dd494b754321cf685bbc635329d8fdc678b05df52a818847c51c74fbc5272a4be5370554f9c59"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/array-timsort/-/array-timsort-1.0.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/array-timsort"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-/+3GRL7dDAGEfM6TseQk/U+mi18TU2Ms9I3UlLdUMhz2hbvGNTKdj9xniwXfUqgYhHxRx0+8UnKkvlNwVU+cWQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/array-timsort/-/array-timsort-1.0.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/assertion-error@2.0.1",
       "name": "assertion-error",
       "version": "2.0.1",
@@ -12307,6 +15205,48 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/callsites@3.1.0",
+      "name": "callsites",
+      "version": "3.1.0",
+      "purl": "pkg:npm/callsites@3.1.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3fc06302c5ef652f95203508d7584709012fef8613ebb6148b924914d588a8bdb7e6c0668d7e3eab1f4cbaf96ce62bf234435cb71e3ac502d0dda4ee13bb2c69"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/callsites"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/chai@6.3.0",
       "name": "chai",
       "version": "6.3.0",
@@ -12344,6 +15284,132 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/chai/-/chai-6.3.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/chalk-template@1.1.3",
+      "name": "chalk-template",
+      "version": "1.1.3",
+      "purl": "pkg:npm/chalk-template@1.1.3",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "283b7ba10f8b445d952c5b1301977be993422906bc2ee5bb49990d24c92b88ccef952363e9d23e4be7f8d667caf684ed8a5e3db1e1d5c9a6edb75ef9dec14bdb"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/chalk-template/-/chalk-template-1.1.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/chalk-template"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-KDt7oQ+LRF2VLFsTAZd76ZNCKQa8LuW7SZkNJMkriMzvlSNj6dI+S+f41mfK9oTtil49seHVyabtt1753sFL2w=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/chalk-template/-/chalk-template-1.1.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/chalk@5.6.2",
+      "name": "chalk",
+      "version": "5.6.2",
+      "purl": "pkg:npm/chalk@5.6.2",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ecdcc12f4acde9f3145be7fb03a228e21e34a90946fb11a6b4cc5f6e71ff2bb4c0b6df094165502beea0d145ca31e549a3257912490db04ad0f29543ddb2c76c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/chalk/-/chalk-5.6.2.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/chalk"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-7NzBL0rN6fMUW+f7A6Io4h40qQlG+xGmtMxfbnH/K7TAtt8JQWVQK+6g0UXKMeVJoyV5EkkNsErQ8pVD3bLHbA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/chalk/-/chalk-5.6.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/clear-module@4.1.3",
+      "name": "clear-module",
+      "version": "4.1.3",
+      "purl": "pkg:npm/clear-module@4.1.3",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5dd2eb83b0676d72a7b72adbb3674d8c337d095a1343e595d22ee34f9febf5a87301a4834b30bd7b6395641fd05706f105bd7fd4078e6f38e5c6c624e4716fc3"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/clear-module/-/clear-module-4.1.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/clear-module"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-XdLrg7BnbXKntyrbs2dNjDN9CVoTQ+WV0i7jT5/r9ahzAaSDSzC9e2OVZB/QVwbxBb1/1AeObzjlxsYk5HFvww=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/clear-module/-/clear-module-4.1.3.tgz"
         }
       ]
     },
@@ -12395,6 +15461,48 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/commander@13.1.0",
+      "name": "commander",
+      "version": "13.1.0",
+      "purl": "pkg:npm/commander@13.1.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "feb15e0a934941b852663195c0ef51155df13ea6e71114bc326210cc2b43ff397a82926e57f6cc2ee37dda81b717b77ca031071d1aee8d25cd52bf1fa639ed2b"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/commander/-/commander-13.1.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell/node_modules/commander"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-/rFeCpNJQbhSZjGVwO9RFV3xPqbnERS8MmIQzCtD/zl6gpJuV/bMLuN92oG3F7d8oDEHHRrujSXNUr8fpjntKw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/commander/-/commander-13.1.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/commander@14.0.3",
       "name": "commander",
       "version": "14.0.3",
@@ -12436,6 +15544,48 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/commander/-/commander-14.0.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/comment-json@4.6.2",
+      "name": "comment-json",
+      "version": "4.6.2",
+      "purl": "pkg:npm/comment-json@4.6.2",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "476af37bf8435f7d2eba5e0d668219efa2264892c5c67ff5fd9c6d282d4befbcb65f593ec98bb58e829b02d300d85837859ad33a2c342399b054ca3471fdb9d3"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/comment-json/-/comment-json-4.6.2.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/comment-json"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-R2rze/hDX30uul4NZoIZ76ImSJLFxn/1/ZxtKC1L77y2X1k+yYu1joKbAtMA2Fg3hZrTOiw0I5mwVMo0cf250w=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/comment-json/-/comment-json-4.6.2.tgz"
         }
       ]
     },
@@ -12528,6 +15678,384 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cspell-config-lib@8.19.4",
+      "name": "cspell-config-lib",
+      "version": "8.19.4",
+      "purl": "pkg:npm/cspell-config-lib@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2ed14d644595ae7a63893360103b15374e54aa1849d620341e74efe23b1ab1c3de865694615a32b9c80d6c5791b3a50c6829499ea474a93f659cf5fe28ed4e2e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cspell-config-lib/-/cspell-config-lib-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell-config-lib"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-LtFNZEWVrnpjiTNgEDsVN05UqhhJ1iA0HnTv4jsascPehlaUYVoyucgNbFeRs6UMaClJnqR0qT9lnPX+KO1OLg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/cspell-config-lib/-/cspell-config-lib-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cspell-dictionary@8.19.4",
+      "name": "cspell-dictionary",
+      "version": "8.19.4",
+      "purl": "pkg:npm/cspell-dictionary@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "96bf2e226ed6b9bf13a115cef5fe9fee29f8dbd3f51209b723e3ecdd919f5a9c0b4c25019c7bc974d17f910a85ecf2f42f0e9a7177235561584fb97659db2dda"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cspell-dictionary/-/cspell-dictionary-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell-dictionary"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-lr8uIm7Wub8ToRXO9f6f7in429P1Egm3I+Ps3ZGfWpwLTCUBnHvJdNF/kQqF7PL0Lw6acXcjVWFYT7l2Wdst2g=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/cspell-dictionary/-/cspell-dictionary-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cspell-gitignore@8.19.4",
+      "name": "cspell-gitignore",
+      "version": "8.19.4",
+      "purl": "pkg:npm/cspell-gitignore@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2ab562ca93e294d50759990c57448cf0ff444152321fc1ef52a16c708efe732cd69e5825bf3a83755e0de5ff80c7998af88a91eab4c45fc2596c2c0859657ba2"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cspell-gitignore/-/cspell-gitignore-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell-gitignore"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-KrViypPilNUHWZkMV0SM8P9EQVIyH8HvUqFscI7+cyzWnlglvzqDdV4N5f+Ax5mK+IqR6rTEX8JZbCwIWWV7og=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/cspell-gitignore/-/cspell-gitignore-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cspell-glob@8.19.4",
+      "name": "cspell-glob",
+      "version": "8.19.4",
+      "purl": "pkg:npm/cspell-glob@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d38dae0d4f918c0cfcf36c3e0d72ae631236aeb8153df4500d8bc842f52b63585ec47e2c1db9deefcf8e3251638f33821008328e79b592d5940829a1d3ca5053"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cspell-glob/-/cspell-glob-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell-glob"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-042uDU+RjAz882w+DXKuYxI2rrgVPfRQDYvIQvUrY1hexH4sHbne78+OMlFjjzOCEAgyjnm1ktWUCCmh08pQUw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/cspell-glob/-/cspell-glob-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cspell-grammar@8.19.4",
+      "name": "cspell-grammar",
+      "version": "8.19.4",
+      "purl": "pkg:npm/cspell-grammar@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9735a06584eefcbec334e1e3c6e29ff07ec3097beb68730ac6d14e6dff1b033813f9a0667b2e5f5b62ef8975246762dbd91d2a418f932795481a812335fe79a3"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cspell-grammar/-/cspell-grammar-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell-grammar"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-lzWgZYTu/L7DNOHjxuKf8H7DCXvraHMKxtFObf8bAzgT+aBmey5fW2LviXUkZ2Lb2R0qQY+TJ5VIGoEjNf55ow=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/cspell-grammar/-/cspell-grammar-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cspell-io@8.19.4",
+      "name": "cspell-io",
+      "version": "8.19.4",
+      "purl": "pkg:npm/cspell-io@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5b8f1e809a99dac68484f59fe5fb728a086f9b89b3b7110e8b8e482ec2a016291771616cd07d3f84bc2a545783bab8042d2ce9aebd766fa757b2bebb755f1a9a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cspell-io/-/cspell-io-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell-io"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-W48egJqZ2saEhPWf5ftyighvm4mztxEOi45ILsKgFikXcWFs0H0/hLwqVFeDurgELSzprr12b6dXsr67dV8amg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/cspell-io/-/cspell-io-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cspell-lib@8.19.4",
+      "name": "cspell-lib",
+      "version": "8.19.4",
+      "purl": "pkg:npm/cspell-lib@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3707dd08262d201350b997283253262f71d2bf6a255cd12b322fda39323d041023bc21e38605f985b1f248c6743453729e737e3256eee64a282796ac65e07728"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cspell-lib/-/cspell-lib-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell-lib"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-NwfdCCYtIBNQuZcoMlMmL3HSv2olXNErMi/aOTI9BBAjvCHjhgX5hbHySMZ0NFNynnN+Mlbu5kooJ5asZeB3KA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/cspell-lib/-/cspell-lib-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cspell-trie-lib@8.19.4",
+      "name": "cspell-trie-lib",
+      "version": "8.19.4",
+      "purl": "pkg:npm/cspell-trie-lib@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c883e598648fded4f78fc366bbeec236990f87f8013b6a2f767a8d99957e2cdb50995c6a15dd9f1fb5ef4754ca8d0c9cb521f58a9d0fe6e21d266cd8d6e85a62"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cspell-trie-lib/-/cspell-trie-lib-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell-trie-lib"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-yIPlmGSP3tT3j8Nmu+7CNpkPh/gBO2ovdnqNmZV+LNtQmVxqFd2fH7XvR1TKjQyctSH1ip0P5uIdJmzY1uhaYg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/cspell-trie-lib/-/cspell-trie-lib-8.19.4.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cspell@8.19.4",
+      "name": "cspell",
+      "version": "8.19.4",
+      "purl": "pkg:npm/cspell@8.19.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b6868bacb8f7bac598d01bdd8baeb5ccc9a9296d8354b006ded730900bf82414e2b1d2119f5e6437fa990eb85289e5048558098192431f850a462ab6f66205c4"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cspell/-/cspell-8.19.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/cspell"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-toaLrLj3usWY0Bvdi661zMmpKW2DVLAG3tcwkAv4JBTisdIRn15kN/qZDrhSieUEhVgJgZJDH4UKRiq29mIFxA=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/cspell/-/cspell-8.19.4.tgz"
         }
       ]
     },
@@ -12666,6 +16194,48 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/env-paths@3.0.0",
+      "name": "env-paths",
+      "version": "3.0.0",
+      "purl": "pkg:npm/env-paths@3.0.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "76d2544dea73316dcb9bf34fc517f7c0fe3ae365168632f6b10c5cfb29b660c8f59bf1f6cc33503a57b369fce41f09fab0cb2d8c74f01ba89042c72d0d6fdbd4"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/env-paths/-/env-paths-3.0.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/env-paths"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-dtJUTepzMW3Lm/NPxRf3wP4642UWhjL2sQxc+ym2YMj1m/H2zDNQOlezafzkHwn6sMstjHTwG6iQQsctDW/b1A=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/env-paths/-/env-paths-3.0.0.tgz"
         }
       ]
     },
@@ -12981,6 +16551,48 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/esprima@4.0.1",
+      "name": "esprima",
+      "version": "4.0.1",
+      "purl": "pkg:npm/esprima@4.0.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "786b85170ed4a5d6be838a7e407be75b44724d7fd255e2410ccfe00ad30044ed1c2ee4f61dc10a9d33ef86357a6867aaac207fb1b368a742acce6d23b1a594e0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/esprima/-/esprima-4.0.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/esprima"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-eGuFFw7Upda+g4p+QHvnW0RyTX/SVeJBDM/gCtMARO0cLuT2HcEKnTPvhjV6aGeqrCB/sbNop0Kszm0jsaWU4A=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/esprima/-/esprima-4.0.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/estree-walker@3.0.3",
       "name": "estree-walker",
       "version": "3.0.3",
@@ -13157,6 +16769,90 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/fast-equals@5.4.5",
+      "name": "fast-equals",
+      "version": "5.4.5",
+      "purl": "pkg:npm/fast-equals@5.4.5",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c8a129705b913eefe94d02f6541f18284db216576b2e522ca16b497819c076a121beedb53a09054f40bc9e37ffc587362d264612bdcaf491a3b611c9c6754bbd"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fast-equals/-/fast-equals-5.4.5.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/fast-equals"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-yKEpcFuRPu/pTQL2VB8YKE2yFldrLlIsoWtJeBnAdqEhvu21OgkFT0C8njf/xYc2LSZGEr3K9JGjthHJxnVLvQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/fast-equals/-/fast-equals-5.4.5.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-json-stable-stringify@2.1.0",
+      "name": "fast-json-stable-stringify",
+      "version": "2.1.0",
+      "purl": "pkg:npm/fast-json-stable-stringify@2.1.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "96177fc05f8b93df076684c2b6556b687b5f8795d88a32236a55dc93bb1a52db9a9d20f22ccc671e149710326a1f10fb9ac47c0f4b829aa964c23095f31bf01f"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/fast-json-stable-stringify"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-lhd/wF+Lk98HZoTCtlVraHtfh5XYijIjalXck7saUtuanSDyLMxnHhSXEDJqHxD7msR8D0uCmqlkwjCV8xvwHw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/fdir@6.5.0",
       "name": "fdir",
       "version": "6.5.0",
@@ -13240,6 +16936,132 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/feaxios/-/feaxios-0.0.23.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/file-entry-cache@9.1.0",
+      "name": "file-entry-cache",
+      "version": "9.1.0",
+      "purl": "pkg:npm/file-entry-cache@9.1.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fe9a8f146f857715908fefd64aecd748368dcf18132ebfcead1d50baa7c46730da92975813bd0fc14c4bec13d46bc8698dbbd8d7eaaf0a5f24fbc4eadf8c4982"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-9.1.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/file-entry-cache"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-/pqPFG+FdxWQj+/WSuzXSDaNzxgTLr/OrR1QuqfEZzDakpdYE70PwUxL7BPUa8hpjbvY1+qvCl8k+8Tq34xJgg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-9.1.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/flat-cache@5.0.0",
+      "name": "flat-cache",
+      "version": "5.0.0",
+      "purl": "pkg:npm/flat-cache@5.0.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "26ba859b2525d8f9cf8b53af2f24d51e742fc10d12f9eea5192c2ef0e90066549a34865c8936361ff70e3913b1b010359bf2d93470eca8080366de9a916723b1"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/flat-cache/-/flat-cache-5.0.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/flat-cache"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-JrqFmyUl2PnPi1OvLyTVHnQvwQ0S+e6lGSwu8OkAZlSaNIZciTY2H/cOOROxsBA1m/LZNHDsqAgDZt6akWcjsQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/flat-cache/-/flat-cache-5.0.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/flatted@3.4.4",
+      "name": "flatted",
+      "version": "3.4.4",
+      "purl": "pkg:npm/flatted@3.4.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e7ec9b841640344271687dd7e5ebc015ab54c4b7c41d2afb9fa91827ed50774994aabe1ebbd8087fa1836d61dff112628c7ae38cef06fa56b5e1294bd92792d5"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/flatted/-/flatted-3.4.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/flatted"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-5+ybhBZANEJxaH3X5evAFatUxLfEHSr7n6kYJ+1Qd0mUqr4eu9gIf6GDbWHf8RJijHrjjO8G+la14SlL2SeS1Q=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/flatted/-/flatted-3.4.4.tgz"
         }
       ]
     },
@@ -13433,6 +17255,48 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/gensequence@7.0.0",
+      "name": "gensequence",
+      "version": "7.0.0",
+      "purl": "pkg:npm/gensequence@7.0.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e3b16bc75dda661d3569f1c94c1df34ed28894523abd663e31808df50a5ec3a8b9dab7ca8e784217f9756250bc52610cbef9ed659eb3e0f882726cae79d47669"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/gensequence/-/gensequence-7.0.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/gensequence"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-47Frx13aZh01afHJTB3zTtKIlFI6vWY+MYCN9Qpew6i52rfKjnhCF/l1YlC8UmEMvvntZZ6z4PiCcmyuedR2aQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/gensequence/-/gensequence-7.0.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/get-intrinsic@1.3.0",
       "name": "get-intrinsic",
       "version": "1.3.0",
@@ -13520,6 +17384,48 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/global-directory@4.0.1",
+      "name": "global-directory",
+      "version": "4.0.1",
+      "purl": "pkg:npm/global-directory@4.0.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c074d47035286751f9ff4895a84b9d616e3f90094de5c6778ff6d79f40e96e2ce5f6269455e5921ea88e8ec824e8e5b66e42dc95b063cdec01cfac1e435cc0d9"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/global-directory/-/global-directory-4.0.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/global-directory"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-wHTUcDUoZ1H5/0iVqEudYW4/kAlN5cZ3j/bXn0Dpbizl9iaUVeWSHqiOjsgk6OW2bkLclbBjzewBz6weQ1zA2Q=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/global-directory/-/global-directory-4.0.1.tgz"
         }
       ]
     },
@@ -13801,6 +17707,132 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/import-fresh@3.3.1",
+      "name": "import-fresh",
+      "version": "3.3.1",
+      "purl": "pkg:npm/import-fresh@3.3.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4d1dca7eb4d94d82cf07a8d48dfc7a305f56716ac72fdb2ee5339b2b866462005d58a3ce1684a8408744b93b91f36a66b711f6b29586f61e9eb707ebd692c1a9"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/import-fresh/-/import-fresh-3.3.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/import-fresh"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/import-fresh/-/import-fresh-3.3.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/import-meta-resolve@4.2.0",
+      "name": "import-meta-resolve",
+      "version": "4.2.0",
+      "purl": "pkg:npm/import-meta-resolve@4.2.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "22abf67f369340ddbcb3f170640a05ab4652b3fee13001c9557fb0f0f665ddc635f4fc64ea31456a5c50a087d6dbcdba8bf7c32d7bfc2221194484f4943b9672"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/import-meta-resolve/-/import-meta-resolve-4.2.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/import-meta-resolve"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-Iqv2fzaTQN28s/FwZAoFq0ZSs/7hMAHJVX+w8PZl3cY19Pxk6jFFalxQoIfW2826i/fDLXv8IiEZRIT0lDuWcg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/import-meta-resolve/-/import-meta-resolve-4.2.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ini@4.1.1",
+      "name": "ini",
+      "version": "4.1.1",
+      "purl": "pkg:npm/ini@4.1.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4109e7c4dc9fbe61c522c8fb8243dc632991f09770fe8ee6a796458a1c67ea1f028ba7e1dc3c7813580f8e9404a48b8fa3d5d5358fd953087804f3231b22f4d6"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ini/-/ini-4.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/ini"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-QQnnxNyfvmHFIsj7gkPcYymR8Jdw/o7mp5ZFihxn6h8Ci6fh3Dx4E1gPjpQEpIuPo9XVNY/ZUwh4BPMjGyL01g=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/ini/-/ini-4.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/is-retry-allowed@3.0.0",
       "name": "is-retry-allowed",
       "version": "3.0.0",
@@ -13842,6 +17874,48 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/is-retry-allowed/-/is-retry-allowed-3.0.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-buffer@3.0.1",
+      "name": "json-buffer",
+      "version": "3.0.1",
+      "purl": "pkg:npm/json-buffer@3.0.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e1b57905f4769aa7d04c99be579b4f3dd7fe669ba1888bd3b8007983c91cad7399a534ff430c15456072c17d68cebea512e3dd6c7c70689966f46ea6236b1f49"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/json-buffer/-/json-buffer-3.0.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/json-buffer"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-4bV5BfR2mqfQTJm+V5tPPdf+ZpuhiIvTuAB5g8kcrXOZpTT/QwwVRWBywX1ozr6lEuPdbHxwaJlm9G6mI2sfSQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/json-buffer/-/json-buffer-3.0.1.tgz"
         }
       ]
     },
@@ -13892,6 +17966,48 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/json-with-bigint/-/json-with-bigint-3.5.12.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/keyv@4.5.4",
+      "name": "keyv",
+      "version": "4.5.4",
+      "purl": "pkg:npm/keyv@4.5.4",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a3154790747f1097f608d5e75b144b5ba9a0ec9c82094706d03b441a62f672d528d4f3538a7d4f52297eafffb8af93295600bf7e7d648ecc7b9a34ae8caa88a7"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/keyv/-/keyv-4.5.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/keyv"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-oxVHkHR/EJf2CNXnWxRLW6mg7JyCCUcG0DtEGmL2ctUo1PNTin1PUil+r/+4r5MpVgC/fn1kjsx7mjSujKqIpw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/keyv/-/keyv-4.5.4.tgz"
         }
       ]
     },
@@ -14207,6 +18323,90 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/parent-module@1.0.1",
+      "name": "parent-module",
+      "version": "1.0.1",
+      "purl": "pkg:npm/parent-module@1.0.1",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "190d84591a5057cfe8f80c3c62ab5f6593df3515996246e2744f64e6ba65fe10b7bed1c705f1a6d887e2eaa595f9ca031a4ad42990311372e8b7991cb11961fa"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/import-fresh/node_modules/parent-module"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/parent-module@2.0.0",
+      "name": "parent-module",
+      "version": "2.0.0",
+      "purl": "pkg:npm/parent-module@2.0.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ba8d19f4925e5b3bfc046fad45c6a904a349d1dae8f5c2f27331b3ba54ba11f7b201d782f6c6e88ed5ba5f0bd8c499049def449fe2765c4978cf282555e23016"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/parent-module/-/parent-module-2.0.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/parent-module"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-uo0Z9JJeWzv8BG+tRcapBKNJ0dro9cLyczGzulS6EfeyAdeC9sbojtW6XwvYxJkEne9En+J2XEl4zyglVeIwFg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/parent-module/-/parent-module-2.0.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/pathe@2.0.3",
       "name": "pathe",
       "version": "2.0.3",
@@ -14463,6 +18663,90 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/resolve-from@4.0.0",
+      "name": "resolve-from",
+      "version": "4.0.0",
+      "purl": "pkg:npm/resolve-from@4.0.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a5bfcc6265ecb40932b11171f2988d235b4614d408140def904dc6ab812e035745ea01e9ffebe066ab021896a9bf2f0ddd0fb8a3b170beab8f25c9d9ed1632e2"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/resolve-from/-/resolve-from-4.0.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/import-fresh/node_modules/resolve-from"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-pb/MYmXstAkysRFx8piNI1tGFNQIFA3vkE3Gq4EuA1dF6gHp/+vgZqsCGJapvy8N3Q+4o7FwvquPJcnZ7RYy4g=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/resolve-from/-/resolve-from-4.0.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/resolve-from@5.0.0",
+      "name": "resolve-from",
+      "version": "5.0.0",
+      "purl": "pkg:npm/resolve-from@5.0.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a9883d28fdb8743e6a91af49e3b774695932d0df9be1f4d4f3d2cdf620e78c1e706a4b220b8f6bbcc0743eb509406a13987e745cf8aa3af0230df6a28c6c5867"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/resolve-from/-/resolve-from-5.0.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/resolve-from"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-qYg9KP24dD5qka9J47d0aVky0N+b4fTU89LN9iDnjB5waksiC49rvMB0PrUJQGoTmH50XPiqOvAjDfaijGxYZw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/resolve-from/-/resolve-from-5.0.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/rollup@4.63.1",
       "name": "rollup",
       "version": "4.63.1",
@@ -14500,6 +18784,48 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/rollup/-/rollup-4.63.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/semver@7.8.6",
+      "name": "semver",
+      "version": "7.8.6",
+      "purl": "pkg:npm/semver@7.8.6",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f65a52494e0c972de6aedaeec0bb3578b2bafa0cdbcea78117044d8c88c4fbd2ee0e959d61cb6b4254377a3d489608bb8249e9b134673e82cff03a421ea1c827"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/semver"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz"
         }
       ]
     },
@@ -15297,6 +19623,90 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/vscode-languageserver-textdocument@1.0.16",
+      "name": "vscode-languageserver-textdocument",
+      "version": "1.0.16",
+      "purl": "pkg:npm/vscode-languageserver-textdocument@1.0.16",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a9e344b8e8bd6b7aa4a917fb19f7b3d962f65709414cb08d7a41c118ef64c4f554a7d5ee635e727d327d8f0bcec0a2342363215147d9abde4d4a9f8b2b508b42"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/vscode-languageserver-textdocument/-/vscode-languageserver-textdocument-1.0.16.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/vscode-languageserver-textdocument"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-qeNEuOi9a3qkqRf7Gfez2WL2VwlBTLCNekHBGO9kxPVUp9XuY15yfTJ9jwvOwKI0I2MhUUfZq95NSp+LK1CLQg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/vscode-languageserver-textdocument/-/vscode-languageserver-textdocument-1.0.16.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vscode-uri@3.2.0",
+      "name": "vscode-uri",
+      "version": "3.2.0",
+      "purl": "pkg:npm/vscode-uri@3.2.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9b6817a376e7d06d644fd227ccc7f4edf4dba8c6c6b727248f76c7e64b4b3bed52b2ffb28804d9e1d870690bfd5195b1261e84f481469d0ca3816543595043ae"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/vscode-uri/-/vscode-uri-3.2.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/vscode-uri"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/vscode-uri/-/vscode-uri-3.2.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/why-is-node-running@2.3.0",
       "name": "why-is-node-running",
       "version": "2.3.0",
@@ -15334,6 +19744,48 @@
         {
           "name": "weighin:resolved-source",
           "value": "https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/xdg-basedir@5.1.0",
+      "name": "xdg-basedir",
+      "version": "5.1.0",
+      "purl": "pkg:npm/xdg-basedir@5.1.0",
+      "scope": "excluded",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1823c01cbbeb207d77f9cd12b9a730bd1623d92c495d0e246954d3e7180bde43ebcf9e97c64176d481a18d2135f96d1ac3b8290564465cb08f9cf6f2ea54a999"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/xdg-basedir/-/xdg-basedir-5.1.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "weighin:classification",
+          "value": "dev-only"
+        },
+        {
+          "name": "weighin:install-location",
+          "value": "node_modules/xdg-basedir"
+        },
+        {
+          "name": "weighin:lock-integrity",
+          "value": "sha512-GCPAHLvrIH13+c0SuacwvRYj2SxJXQ4kaVTT5xgL3kPrz56XxkF21IGhjSE1+W0aw7gpBWRGXLCPnPby6lSpmQ=="
+        },
+        {
+          "name": "weighin:lockfile",
+          "value": "package-lock.json"
+        },
+        {
+          "name": "weighin:resolved-source",
+          "value": "https://registry.npmjs.org/xdg-basedir/-/xdg-basedir-5.1.0.tgz"
         }
       ]
     },
@@ -16459,6 +20911,348 @@
       "dependsOn": []
     },
     {
+      "ref": "pkg:npm/%40cspell/cspell-bundled-dicts@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/dict-ada@4.1.1",
+        "pkg:npm/%40cspell/dict-al@1.1.1",
+        "pkg:npm/%40cspell/dict-aws@4.0.17",
+        "pkg:npm/%40cspell/dict-bash@4.2.3",
+        "pkg:npm/%40cspell/dict-companies@3.2.14",
+        "pkg:npm/%40cspell/dict-cpp@6.0.15",
+        "pkg:npm/%40cspell/dict-cryptocurrencies@5.0.5",
+        "pkg:npm/%40cspell/dict-csharp@4.0.8",
+        "pkg:npm/%40cspell/dict-css@4.1.2",
+        "pkg:npm/%40cspell/dict-dart@2.3.2",
+        "pkg:npm/%40cspell/dict-data-science@2.0.17",
+        "pkg:npm/%40cspell/dict-django@4.1.7",
+        "pkg:npm/%40cspell/dict-docker@1.1.17",
+        "pkg:npm/%40cspell/dict-dotnet@5.0.15",
+        "pkg:npm/%40cspell/dict-elixir@4.0.8",
+        "pkg:npm/%40cspell/dict-en-common-misspellings@2.2.6",
+        "pkg:npm/%40cspell/dict-en-gb@1.1.33",
+        "pkg:npm/%40cspell/dict-en_us@4.4.43",
+        "pkg:npm/%40cspell/dict-filetypes@3.0.18",
+        "pkg:npm/%40cspell/dict-flutter@1.1.1",
+        "pkg:npm/%40cspell/dict-fonts@4.0.6",
+        "pkg:npm/%40cspell/dict-fsharp@1.1.1",
+        "pkg:npm/%40cspell/dict-fullstack@3.2.9",
+        "pkg:npm/%40cspell/dict-gaming-terms@1.1.3",
+        "pkg:npm/%40cspell/dict-git@3.1.1",
+        "pkg:npm/%40cspell/dict-golang@6.0.29",
+        "pkg:npm/%40cspell/dict-google@1.0.9",
+        "pkg:npm/%40cspell/dict-haskell@4.0.6",
+        "pkg:npm/%40cspell/dict-html-symbol-entities@4.0.5",
+        "pkg:npm/%40cspell/dict-html@4.0.16",
+        "pkg:npm/%40cspell/dict-java@5.0.12",
+        "pkg:npm/%40cspell/dict-julia@1.1.1",
+        "pkg:npm/%40cspell/dict-k8s@1.0.13",
+        "pkg:npm/%40cspell/dict-kotlin@1.1.1",
+        "pkg:npm/%40cspell/dict-latex@4.0.4",
+        "pkg:npm/%40cspell/dict-lorem-ipsum@4.0.5",
+        "pkg:npm/%40cspell/dict-lua@4.0.8",
+        "pkg:npm/%40cspell/dict-makefile@1.0.5",
+        "pkg:npm/%40cspell/dict-markdown@2.0.18",
+        "pkg:npm/%40cspell/dict-monkeyc@1.1.2",
+        "pkg:npm/%40cspell/dict-node@5.0.9",
+        "pkg:npm/%40cspell/dict-npm@5.2.56",
+        "pkg:npm/%40cspell/dict-php@4.1.3",
+        "pkg:npm/%40cspell/dict-powershell@5.0.17",
+        "pkg:npm/%40cspell/dict-public-licenses@2.0.17",
+        "pkg:npm/%40cspell/dict-python@4.5.3",
+        "pkg:npm/%40cspell/dict-r@2.1.1",
+        "pkg:npm/%40cspell/dict-ruby@5.1.4",
+        "pkg:npm/%40cspell/dict-rust@4.1.2",
+        "pkg:npm/%40cspell/dict-scala@5.0.11",
+        "pkg:npm/%40cspell/dict-shell@1.2.0",
+        "pkg:npm/%40cspell/dict-software-terms@5.4.9",
+        "pkg:npm/%40cspell/dict-sql@2.2.1",
+        "pkg:npm/%40cspell/dict-svelte@1.0.7",
+        "pkg:npm/%40cspell/dict-swift@2.0.6",
+        "pkg:npm/%40cspell/dict-terraform@1.1.4",
+        "pkg:npm/%40cspell/dict-typescript@3.2.3",
+        "pkg:npm/%40cspell/dict-vue@3.0.5"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40cspell/cspell-json-reporter@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/cspell-types@8.19.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40cspell/cspell-pipe@8.19.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/cspell-resolver@8.19.4",
+      "dependsOn": [
+        "pkg:npm/global-directory@4.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40cspell/cspell-service-bus@8.19.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/cspell-types@8.19.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-ada@4.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-al@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-aws@4.0.17",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-bash@4.2.3",
+      "dependsOn": [
+        "pkg:npm/%40cspell/dict-shell@1.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-companies@3.2.14",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-cpp@6.0.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-cryptocurrencies@5.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-csharp@4.0.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-css@4.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-dart@2.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-data-science@2.0.17",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-django@4.1.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-docker@1.1.17",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-dotnet@5.0.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-elixir@4.0.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-en-common-misspellings@2.2.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-en-gb@1.1.33",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-en_us@4.4.43",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-filetypes@3.0.18",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-flutter@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-fonts@4.0.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-fsharp@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-fullstack@3.2.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-gaming-terms@1.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-git@3.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-golang@6.0.29",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-google@1.0.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-haskell@4.0.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-html-symbol-entities@4.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-html@4.0.16",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-java@5.0.12",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-julia@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-k8s@1.0.13",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-kotlin@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-latex@4.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-lorem-ipsum@4.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-lua@4.0.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-makefile@1.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-markdown@2.0.18",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-monkeyc@1.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-node@5.0.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-npm@5.2.56",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-php@4.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-powershell@5.0.17",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-public-licenses@2.0.17",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-python@4.5.3",
+      "dependsOn": [
+        "pkg:npm/%40cspell/dict-data-science@2.0.17"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-r@2.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-ruby@5.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-rust@4.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-scala@5.0.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-shell@1.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-software-terms@5.4.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-sql@2.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-svelte@1.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-swift@2.0.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-terraform@1.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-typescript@3.2.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dict-vue@3.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/dynamic-import@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/url@8.19.4",
+        "pkg:npm/import-meta-resolve@4.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40cspell/filetypes@8.19.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/strong-weak-map@8.19.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40cspell/url@8.19.4",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/%40esbuild/aix-ppc64@0.25.6",
       "dependsOn": []
     },
@@ -16968,6 +21762,10 @@
       ]
     },
     {
+      "ref": "pkg:npm/array-timsort@1.0.3",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/assertion-error@2.0.1",
       "dependsOn": []
     },
@@ -17015,8 +21813,29 @@
       ]
     },
     {
+      "ref": "pkg:npm/callsites@3.1.0",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/chai@6.3.0",
       "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/chalk-template@1.1.3",
+      "dependsOn": [
+        "pkg:npm/chalk@5.6.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/chalk@5.6.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/clear-module@4.1.3",
+      "dependsOn": [
+        "pkg:npm/parent-module@2.0.0",
+        "pkg:npm/resolve-from@5.0.0"
+      ]
     },
     {
       "ref": "pkg:npm/combined-stream@1.0.8",
@@ -17025,8 +21844,19 @@
       ]
     },
     {
+      "ref": "pkg:npm/commander@13.1.0",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/commander@14.0.3",
       "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/comment-json@4.6.2",
+      "dependsOn": [
+        "pkg:npm/array-timsort@1.0.3",
+        "pkg:npm/esprima@4.0.1"
+      ]
     },
     {
       "ref": "pkg:npm/content-type@3.0.0",
@@ -17035,6 +21865,111 @@
     {
       "ref": "pkg:npm/convert-source-map@2.0.0",
       "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/cspell-config-lib@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/cspell-types@8.19.4",
+        "pkg:npm/comment-json@4.6.2",
+        "pkg:npm/yaml@2.9.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cspell-dictionary@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/cspell-pipe@8.19.4",
+        "pkg:npm/%40cspell/cspell-types@8.19.4",
+        "pkg:npm/cspell-trie-lib@8.19.4",
+        "pkg:npm/fast-equals@5.4.5"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cspell-gitignore@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/url@8.19.4",
+        "pkg:npm/cspell-glob@8.19.4",
+        "pkg:npm/cspell-io@8.19.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cspell-glob@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/url@8.19.4",
+        "pkg:npm/picomatch@4.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cspell-grammar@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/cspell-pipe@8.19.4",
+        "pkg:npm/%40cspell/cspell-types@8.19.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cspell-io@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/cspell-service-bus@8.19.4",
+        "pkg:npm/%40cspell/url@8.19.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cspell-lib@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/cspell-bundled-dicts@8.19.4",
+        "pkg:npm/%40cspell/cspell-pipe@8.19.4",
+        "pkg:npm/%40cspell/cspell-resolver@8.19.4",
+        "pkg:npm/%40cspell/cspell-types@8.19.4",
+        "pkg:npm/%40cspell/dynamic-import@8.19.4",
+        "pkg:npm/%40cspell/filetypes@8.19.4",
+        "pkg:npm/%40cspell/strong-weak-map@8.19.4",
+        "pkg:npm/%40cspell/url@8.19.4",
+        "pkg:npm/clear-module@4.1.3",
+        "pkg:npm/comment-json@4.6.2",
+        "pkg:npm/cspell-config-lib@8.19.4",
+        "pkg:npm/cspell-dictionary@8.19.4",
+        "pkg:npm/cspell-glob@8.19.4",
+        "pkg:npm/cspell-grammar@8.19.4",
+        "pkg:npm/cspell-io@8.19.4",
+        "pkg:npm/cspell-trie-lib@8.19.4",
+        "pkg:npm/env-paths@3.0.0",
+        "pkg:npm/fast-equals@5.4.5",
+        "pkg:npm/gensequence@7.0.0",
+        "pkg:npm/import-fresh@3.3.1",
+        "pkg:npm/resolve-from@5.0.0",
+        "pkg:npm/vscode-languageserver-textdocument@1.0.16",
+        "pkg:npm/vscode-uri@3.2.0",
+        "pkg:npm/xdg-basedir@5.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cspell-trie-lib@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/cspell-pipe@8.19.4",
+        "pkg:npm/%40cspell/cspell-types@8.19.4",
+        "pkg:npm/gensequence@7.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cspell@8.19.4",
+      "dependsOn": [
+        "pkg:npm/%40cspell/cspell-json-reporter@8.19.4",
+        "pkg:npm/%40cspell/cspell-pipe@8.19.4",
+        "pkg:npm/%40cspell/cspell-types@8.19.4",
+        "pkg:npm/%40cspell/dynamic-import@8.19.4",
+        "pkg:npm/%40cspell/url@8.19.4",
+        "pkg:npm/chalk-template@1.1.3",
+        "pkg:npm/chalk@5.6.2",
+        "pkg:npm/commander@13.1.0",
+        "pkg:npm/cspell-dictionary@8.19.4",
+        "pkg:npm/cspell-gitignore@8.19.4",
+        "pkg:npm/cspell-glob@8.19.4",
+        "pkg:npm/cspell-io@8.19.4",
+        "pkg:npm/cspell-lib@8.19.4",
+        "pkg:npm/fast-json-stable-stringify@2.1.0",
+        "pkg:npm/file-entry-cache@9.1.0",
+        "pkg:npm/semver@7.8.6",
+        "pkg:npm/tinyglobby@0.2.17"
+      ]
     },
     {
       "ref": "pkg:npm/debug@4.4.3",
@@ -17053,6 +21988,10 @@
         "pkg:npm/es-errors@1.3.0",
         "pkg:npm/gopd@1.2.0"
       ]
+    },
+    {
+      "ref": "pkg:npm/env-paths@3.0.0",
+      "dependsOn": []
     },
     {
       "ref": "pkg:npm/es-define-property@1.0.1",
@@ -17144,6 +22083,10 @@
       ]
     },
     {
+      "ref": "pkg:npm/esprima@4.0.1",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/estree-walker@3.0.3",
       "dependsOn": [
         "pkg:npm/%40types/estree@1.0.9"
@@ -17164,6 +22107,14 @@
       "dependsOn": []
     },
     {
+      "ref": "pkg:npm/fast-equals@5.4.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-json-stable-stringify@2.1.0",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/fdir@6.5.0",
       "dependsOn": []
     },
@@ -17172,6 +22123,23 @@
       "dependsOn": [
         "pkg:npm/is-retry-allowed@3.0.0"
       ]
+    },
+    {
+      "ref": "pkg:npm/file-entry-cache@9.1.0",
+      "dependsOn": [
+        "pkg:npm/flat-cache@5.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/flat-cache@5.0.0",
+      "dependsOn": [
+        "pkg:npm/flatted@3.4.4",
+        "pkg:npm/keyv@4.5.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/flatted@3.4.4",
+      "dependsOn": []
     },
     {
       "ref": "pkg:npm/follow-redirects@1.16.3",
@@ -17196,6 +22164,10 @@
       "dependsOn": []
     },
     {
+      "ref": "pkg:npm/gensequence@7.0.0",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/get-intrinsic@1.3.0",
       "dependsOn": [
         "pkg:npm/call-bind-apply-helpers@1.0.2",
@@ -17215,6 +22187,12 @@
       "dependsOn": [
         "pkg:npm/dunder-proto@1.0.1",
         "pkg:npm/es-object-atoms@1.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/global-directory@4.0.1",
+      "dependsOn": [
+        "pkg:npm/ini@4.1.1"
       ]
     },
     {
@@ -17249,12 +22227,37 @@
       "dependsOn": []
     },
     {
+      "ref": "pkg:npm/import-fresh@3.3.1",
+      "dependsOn": [
+        "pkg:npm/parent-module@1.0.1",
+        "pkg:npm/resolve-from@4.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/import-meta-resolve@4.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/ini@4.1.1",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/is-retry-allowed@3.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/json-buffer@3.0.1",
       "dependsOn": []
     },
     {
       "ref": "pkg:npm/json-with-bigint@3.5.12",
       "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/keyv@4.5.4",
+      "dependsOn": [
+        "pkg:npm/json-buffer@3.0.1"
+      ]
     },
     {
       "ref": "pkg:npm/magic-string@0.30.21",
@@ -17289,6 +22292,18 @@
       "dependsOn": []
     },
     {
+      "ref": "pkg:npm/parent-module@1.0.1",
+      "dependsOn": [
+        "pkg:npm/callsites@3.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/parent-module@2.0.0",
+      "dependsOn": [
+        "pkg:npm/callsites@3.1.0"
+      ]
+    },
+    {
       "ref": "pkg:npm/pathe@2.0.3",
       "dependsOn": []
     },
@@ -17314,6 +22329,14 @@
     },
     {
       "ref": "pkg:npm/proxy-from-env@2.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/resolve-from@4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/resolve-from@5.0.0",
       "dependsOn": []
     },
     {
@@ -17348,6 +22371,10 @@
         "pkg:npm/%40types/estree@1.0.9",
         "pkg:npm/fsevents@2.3.3"
       ]
+    },
+    {
+      "ref": "pkg:npm/semver@7.8.6",
+      "dependsOn": []
     },
     {
       "ref": "pkg:npm/siginfo@2.0.0",
@@ -17454,6 +22481,14 @@
       ]
     },
     {
+      "ref": "pkg:npm/vscode-languageserver-textdocument@1.0.16",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/vscode-uri@3.2.0",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/weighin@1.0.0",
       "dependsOn": [
         "pkg:cargo/weighin-simulation@0.0.0",
@@ -17462,6 +22497,7 @@
         "pkg:npm/%40actions/github@9.1.1",
         "pkg:npm/%40stellar/stellar-sdk@16.0.1",
         "pkg:npm/%40types/node@20.19.43",
+        "pkg:npm/cspell@8.19.4",
         "pkg:npm/esbuild@0.25.6",
         "pkg:npm/prettier@3.9.6",
         "pkg:npm/toml@5.0.1",
@@ -17477,6 +22513,10 @@
         "pkg:npm/siginfo@2.0.0",
         "pkg:npm/stackback@0.0.2"
       ]
+    },
+    {
+      "ref": "pkg:npm/xdg-basedir@5.1.0",
+      "dependsOn": []
     },
     {
       "ref": "pkg:npm/yaml@2.9.1",

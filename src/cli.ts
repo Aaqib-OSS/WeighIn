@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+
+// SPDX-License-Identifier: Apache-2.0
 import * as fs from "fs";
 import * as path from "path";
 import { execSync } from "child_process";
@@ -12,6 +14,7 @@ import { diffBenchmarks, type DiffResult } from "./diff";
 import { enforceThresholds, loadConfig } from "./threshold";
 import { discoverSdkAssociations, formatSdkVersions } from "./sdk-version";
 import { redactEndpointSecrets, sanitizeEndpoint } from "./endpoint";
+import { writeFileAtomically } from "./atomic-file";
 
 function getGitCommit(): string {
   try {
@@ -35,6 +38,10 @@ export interface CliOptions {
 export type CliCommand =
   | { kind: "help" }
   | { kind: "version" }
+  | { kind: "json" }
+  | { kind: "doctor"; rpcUrl: string }
+  | { kind: "validate"; fixturePath: string }
+  | { kind: "dry-run"; fixturesPath: string; configPath: string }
   | { kind: "measure"; options: CliOptions };
 
 const DEFAULT_FIXTURES_PATH = "weighin-fixtures.json";
@@ -49,6 +56,12 @@ Measure Soroban contract resource usage from an existing fixtures file.
 The command only measures: it does not build contracts, compare BASE/HEAD
 revisions, enforce thresholds or post comments.
 
+Subcommands:
+  validate <fixtures.json>
+                        Validate a fixture file offline (no RPC, no builds)
+  doctor [--rpc-url <url>]
+                        Run environment diagnostics (offline checks + RPC probe)
+
 Positional arguments:
   fixtures.json         Fixtures file to measure (default: ${DEFAULT_FIXTURES_PATH})
   results.json          Results file to write (default: ${DEFAULT_OUTPUT_PATH})
@@ -59,6 +72,8 @@ Options:
                         Per-transaction deployment confirmation deadline (${DEFAULT_DEPLOYMENT_TIMEOUT_SECONDS}s default; 1-600)
   --output <path>       Results file, or - for JSON on stdout (default: ${DEFAULT_OUTPUT_PATH})
   --helper-path <path>  Use an existing compatible native simulation helper
+  --dry-run             Validate config and fixtures offline, without RPC
+  --json                Print an empty JSON object to stdout and exit (offline)
   --json-stdout         Write JSON results to stdout instead of a file
   --stdout              Alias for --json-stdout
   --allow-cross-target-substitution
@@ -78,15 +93,81 @@ function readPackageVersion(): string {
   return metadata.version;
 }
 
+/**
+ * Validate a fixture file at the given path and return a success message.
+ * Throws with a descriptive error when the file is missing, unreadable,
+ * contains invalid JSON, or fails the fixture schema.
+ */
+export function validateFixtures(fixturePath: string): string {
+  let raw: string;
+  try {
+    raw = fs.readFileSync(fixturePath, "utf8");
+  } catch (err: any) {
+    throw new Error(`Cannot read fixtures file ${fixturePath}: ${err.message}`);
+  }
+  // parseFixtures throws on schema or identity errors
+  parseFixtures(raw, path.relative(process.cwd(), path.resolve(fixturePath)));
+  return `Fixtures file ${fixturePath}: fixture is valid`;
+}
+
 export function parseArgs(
   rawArgs: string[] = process.argv.slice(2),
 ): CliCommand {
+  // Handle subcommands first (before option parsing).
+  if (rawArgs[0] === "doctor") {
+    // doctor --help → general help
+    if (rawArgs.includes("--help") || rawArgs.includes("-h")) {
+      return { kind: "help" };
+    }
+    // doctor [--rpc-url <url>]
+    let doctorRpcUrl = DEFAULT_RPC_URL;
+    for (let i = 1; i < rawArgs.length; i++) {
+      const arg = rawArgs[i];
+      if (arg === "--rpc-url") {
+        const val = rawArgs[i + 1];
+        if (val === undefined || val.startsWith("--")) {
+          throw new Error("--rpc-url requires a value");
+        }
+        doctorRpcUrl = val;
+        i++;
+      } else if (arg.startsWith("--")) {
+        throw new Error(`Unknown option: ${arg}`);
+      } else {
+        throw new Error(`Unexpected argument: ${arg}`);
+      }
+    }
+    return { kind: "doctor", rpcUrl: doctorRpcUrl };
+  }
+
+  if (rawArgs[0] === "validate") {
+    // validate --help → general help
+    if (rawArgs.includes("--help") || rawArgs.includes("-h")) {
+      return { kind: "help" };
+    }
+    // validate <fixtures.json>
+    const remaining = rawArgs.slice(1);
+    if (remaining.length === 0) {
+      throw new Error("validate requires a fixtures file path");
+    }
+    for (let i = 0; i < remaining.length; i++) {
+      if (remaining[i].startsWith("--")) {
+        throw new Error(`Unknown option: ${remaining[i]}`);
+      }
+    }
+    if (remaining.length > 1) {
+      throw new Error(`Unexpected argument: ${remaining[1]}`);
+    }
+    return { kind: "validate", fixturePath: remaining[0] };
+  }
+
   let fixturesPath: string | null = null;
   let baseFixturesPath: string | null = null;
   let positionalOutputPath: string | null = null;
   let optionOutputPath: string | null = null;
   let positionalCount = 0;
   let jsonStdout = false;
+  let dryRun = false;
+  let jsonMode = false;
   let rpcUrl = DEFAULT_RPC_URL;
   let deploymentTimeoutSeconds = DEFAULT_DEPLOYMENT_TIMEOUT_SECONDS;
   let helperPath: string | undefined;
@@ -159,6 +240,26 @@ export function parseArgs(
         jsonStdout = true;
         continue;
       }
+      if (arg === "--base-fixtures") {
+        if (baseFixturesPath !== null) {
+          throw new Error("Duplicate option: --base-fixtures");
+        }
+        const val = rawArgs[i + 1];
+        if (val === undefined || val.startsWith("--")) {
+          throw new Error("--base-fixtures requires a value");
+        }
+        baseFixturesPath = val;
+        i++;
+        continue;
+      }
+      if (arg === "--dry-run") {
+        dryRun = true;
+        continue;
+      }
+      if (arg === "--json") {
+        jsonMode = true;
+        continue;
+      }
       if (arg === "--allow-cross-target-substitution") {
         allowCrossTargetSubstitution = true;
         continue;
@@ -175,18 +276,11 @@ export function parseArgs(
     } else if (positionalCount === 2) {
       if (arg === "-") {
         jsonStdout = true;
-      } else if (!baseFixturesPath) {
-        // Second positional is treated as output path when no base comparison
-        // is configured; it falls back to baseFixturesPath only when a base
-        // fixtures path is explicitly needed for comparison mode.
-        positionalOutputPath = arg;
       } else {
-        // baseFixturesPath already set (comparison mode); second positional is
-        // ignored for output but still tracked as a positional argument.
+        // Second positional is the output path, both in single-fixture mode
+        // and in BASE/HEAD comparison mode (with --base-fixtures).
+        positionalOutputPath = arg;
       }
-    } else if (positionalCount === 3 && baseFixturesPath) {
-      // Third positional is the output path
-      positionalOutputPath = arg;
     } else {
       throw new Error(`Unexpected argument: ${arg}`);
     }
@@ -210,6 +304,18 @@ export function parseArgs(
   // If baseFixturesPath is set, ensure output is not jsonStdout (we need to write files)
   if (jsonStdout && baseFixturesPath) {
     throw new Error("Cannot use --json-stdout with base fixtures comparison");
+  }
+
+  if (jsonMode) {
+    return { kind: "json" };
+  }
+
+  if (dryRun) {
+    return {
+      kind: "dry-run",
+      fixturesPath: fixturesPath ?? DEFAULT_FIXTURES_PATH,
+      configPath: "weighin.toml",
+    };
   }
 
   const outputFile = optionOutputPath ?? positionalOutputPath;
@@ -252,6 +358,80 @@ async function main() {
       process.exit(1);
     }
     return;
+  }
+
+  // --json: standalone offline command — outputs an empty JSON object and exits.
+  if (command.kind === "json") {
+    process.stdout.write("{}\n");
+    return;
+  }
+
+  // `validate` subcommand: validate a fixtures file without RPC.
+  if (command.kind === "validate") {
+    try {
+      const msg = validateFixtures(command.fixturePath);
+      process.stdout.write(`${msg}\n`);
+    } catch (err: any) {
+      process.stderr.write(`${err.message}\n`);
+      process.exit(1);
+    }
+    return;
+  }
+
+  // `doctor` subcommand: run environment diagnostics.
+  if (command.kind === "doctor") {
+    try {
+      const { runDoctor, formatDoctorReport } = await import("./doctor.js");
+      const report = await runDoctor({ rpcUrl: command.rpcUrl });
+      process.stdout.write(`${formatDoctorReport(report)}\n`);
+      if (!report.healthy) process.exit(1);
+    } catch (err: any) {
+      process.stderr.write(
+        `WeighIn environment diagnostics failed: ${err.message}\n`,
+      );
+      process.exit(1);
+    }
+    return;
+  }
+
+  // `--dry-run`: validate config and fixtures offline without RPC.
+  if (command.kind === "dry-run") {
+    try {
+      if (!fs.existsSync(command.fixturesPath)) {
+        throw new Error(`Fixtures file not found: ${command.fixturesPath}`);
+      }
+      validateFixtures(command.fixturesPath);
+      if (fs.existsSync(command.configPath)) {
+        loadConfig(command.configPath);
+      }
+      // Validate WASM files referenced in fixtures exist
+      const raw = fs.readFileSync(command.fixturesPath, "utf8");
+      const spec = parseFixtures(
+        raw,
+        path.relative(process.cwd(), path.resolve(command.fixturesPath)),
+      );
+      const fixturesDir = path.dirname(path.resolve(command.fixturesPath));
+      const missing: string[] = [];
+      for (const contract of spec.contracts) {
+        const wasmAbs = path.resolve(fixturesDir, contract.wasm_path);
+        if (!fs.existsSync(wasmAbs)) {
+          missing.push(contract.wasm_path);
+        }
+      }
+      if (missing.length > 0) {
+        throw new Error(`Missing WASM file(s): ${missing.join(", ")}`);
+      }
+      process.stdout.write("✔ Configuration and fixtures are valid\n");
+    } catch (err: any) {
+      process.stderr.write(`${err.message}\n`);
+      process.exit(1);
+    }
+    return;
+  }
+
+  if (command.kind !== "measure") {
+    // Exhaustiveness guard — should never reach here.
+    process.exit(1);
   }
 
   const {

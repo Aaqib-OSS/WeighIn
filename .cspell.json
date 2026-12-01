@@ -97,6 +97,7 @@
     "trustline",
     "trustlines",
     "tsconfig",
+    "unbuilt",
     "unrecognised",
     "untimed",
     "untouched",
@@ -107,7 +108,8 @@
     "wasm32",
     "wasm32v1",
     "weighin",
-    "worktrees"
+    "worktrees",
+    "writability"
   ],
   "ignoreRegExpList": [
     "/`[^`]*`/",
