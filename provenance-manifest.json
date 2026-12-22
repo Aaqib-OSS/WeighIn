@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "purpose": "verifiable WeighIn package build provenance",
-  "source_revision": "8ca5fb5337c6d8ed1af4eb80646f398f4ad953c7",
+  "source_revision": "a084435f0b92960f4b0864d676226bc904128198",
   "tools": {
-    "node": "v24.11.1",
-    "npm": "11.6.2"
+    "node": "v22.20.0",
+    "npm": "unavailable"
   },
   "inputs": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "bundled/index.js",
-      "sha256": "cf6c2af54cbcb2f2e96769c4026b437b5fae3e8cd2fb9ac610e1c301ff9100df"
+      "sha256": "395b0a7f958d0d6b9d2276b78f8db21d33092b06ff17ba6373d0ea428ec500b7"
     },
     {
       "path": "native/simulation/Cargo.lock",
@@ -29,7 +29,7 @@
     },
     {
       "path": "native/simulation/src/main.rs",
-      "sha256": "ca7af818f409ab160148f500e07f4fa67dd6c1c6107cd061c3fa8a8bf4a64def"
+      "sha256": "0c839c6f7c26d3646979b78fd93466baa5bdad89064713d385d0ddda7de385b7"
     },
     {
       "path": "package-lock.json",
@@ -37,7 +37,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "a0cb36ad7bd2689e7d9f3836bc3efdce7105e40eba72332bfc74b8c532ee2925"
+      "sha256": "07034a8baef33ea0c69873dbd73b49c05796825de6ffe169bd3cee29e0c913c4"
     },
     {
       "path": "src/account.ts",
@@ -69,7 +69,7 @@
     },
     {
       "path": "src/cli.ts",
-      "sha256": "99e321f423229d207c734ff4ce1d83d905866064ef0b005dbc29bef590f76f59"
+      "sha256": "1619ddf702a5f9c24b363ef9bea41ddbba381f45c8b724b89c8aa6e6c011f1d7"
     },
     {
       "path": "src/comment-action.ts",
@@ -77,11 +77,11 @@
     },
     {
       "path": "src/comment.ts",
-      "sha256": "cd367504e47aa0f3a1b4a0fe2d6eec579faf39c973bebdbbf29f230bd69d2209"
+      "sha256": "dde63104f3ca16f54116411100b856e82c1eccd60ba2887d3aa8212198b01be9"
     },
     {
       "path": "src/config.ts",
-      "sha256": "466f08e9b16b2d4ac40316b7c5fe50c6cdb74444152333677f240b58d16098ac"
+      "sha256": "14cd4efea20ad402d0c3f4d7c86d9dc4aa3985e99aacc960956707ff46aafc64"
     },
     {
       "path": "src/dependency-inventory.ts",

@@ -75,14 +75,17 @@ describe("parseArgs local comparison mode", () => {
   });
 
   it("rejects blank or whitespace-only --base-fixtures values (#646)", () => {
-    expect(() => parseArgs(["--base-fixtures", " "]))
-      .toThrow("--base-fixtures requires a value");
-    
-    expect(() => parseArgs(["--base-fixtures", "  "]))
-      .toThrow("--base-fixtures requires a value");
-    
-    expect(() => parseArgs(["--base-fixtures", "\t"]))
-      .toThrow("--base-fixtures requires a value");
+    expect(() => parseArgs(["--base-fixtures", " "])).toThrow(
+      "--base-fixtures requires a value",
+    );
+
+    expect(() => parseArgs(["--base-fixtures", "  "])).toThrow(
+      "--base-fixtures requires a value",
+    );
+
+    expect(() => parseArgs(["--base-fixtures", "\t"])).toThrow(
+      "--base-fixtures requires a value",
+    );
   });
 
   it("accepts valid non-empty --base-fixtures paths", () => {

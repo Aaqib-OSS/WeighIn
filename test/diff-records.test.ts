@@ -273,29 +273,35 @@ describe("scripts/diff-records.cjs", () => {
 
   describe("UsageError classification and exit status 2 (#647)", () => {
     it("classifies invalid --format values as usage errors", () => {
-      expect(() => parseArgs(["base.json", "head.json", "--format", "csv"]))
-        .toThrow("invalid --format value: csv");
+      expect(() =>
+        parseArgs(["base.json", "head.json", "--format", "csv"]),
+      ).toThrow("invalid --format value: csv");
     });
 
     it("classifies unknown options as usage errors", () => {
-      expect(() => parseArgs(["base.json", "head.json", "--unknown"]))
-        .toThrow("unknown option: --unknown");
+      expect(() => parseArgs(["base.json", "head.json", "--unknown"])).toThrow(
+        "unknown option: --unknown",
+      );
     });
 
     it("classifies missing option values as usage errors", () => {
-      expect(() => parseArgs(["base.json", "head.json", "--config"]))
-        .toThrow("--config requires a value");
-      
-      expect(() => parseArgs(["base.json", "head.json", "--format"]))
-        .toThrow("--format requires a value");
+      expect(() => parseArgs(["base.json", "head.json", "--config"])).toThrow(
+        "--config requires a value",
+      );
+
+      expect(() => parseArgs(["base.json", "head.json", "--format"])).toThrow(
+        "--format requires a value",
+      );
     });
 
     it("classifies incorrect positional argument counts as usage errors", () => {
-      expect(() => parseArgs(["only-base.json"]))
-        .toThrow("expected <base.json> <head.json>");
-      
-      expect(() => parseArgs(["a.json", "b.json", "c.json"]))
-        .toThrow("expected <base.json> <head.json>");
+      expect(() => parseArgs(["only-base.json"])).toThrow(
+        "expected <base.json> <head.json>",
+      );
+
+      expect(() => parseArgs(["a.json", "b.json", "c.json"])).toThrow(
+        "expected <base.json> <head.json>",
+      );
     });
   });
 });

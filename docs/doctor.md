@@ -33,7 +33,6 @@ weighin doctor --rpc-url http://localhost:8000/rpc
 
 ## Options
 
-
 ## Options
 
 | Option | Description | Default |

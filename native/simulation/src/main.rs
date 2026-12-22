@@ -314,7 +314,11 @@ mod tests {
         })
     }
 
-    fn contract_data_key(contract_byte: u8, key_val: u32, durability: ContractDataDurability) -> LedgerKey {
+    fn contract_data_key(
+        contract_byte: u8,
+        key_val: u32,
+        durability: ContractDataDurability,
+    ) -> LedgerKey {
         LedgerKey::ContractData(LedgerKeyContractData {
             contract: contract_address(contract_byte),
             key: ScVal::U32(key_val),
@@ -322,7 +326,11 @@ mod tests {
         })
     }
 
-    fn contract_data_entry(contract_byte: u8, key_val: u32, durability: ContractDataDurability) -> LedgerEntryData {
+    fn contract_data_entry(
+        contract_byte: u8,
+        key_val: u32,
+        durability: ContractDataDurability,
+    ) -> LedgerEntryData {
         LedgerEntryData::ContractData(ContractDataEntry {
             ext: ExtensionPoint::V0,
             contract: contract_address(contract_byte),

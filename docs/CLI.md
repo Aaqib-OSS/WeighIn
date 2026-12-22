@@ -101,7 +101,6 @@ their remediation details.
 
 The following options are supported by the current CLI implementation.
 
-
 | Option | Description | Default |
 |---|---|---|
 | `--fixtures <path>` | Path to the fixture declaration file; alternative to the first positional fixture argument | `weighin-fixtures.json` |

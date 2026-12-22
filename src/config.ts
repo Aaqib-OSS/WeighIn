@@ -40,9 +40,7 @@ export const GlobalThresholdsSchema = z
   .strict();
 
 // Helper to normalize metric keys to lowercase during parsing
-function normalizeMetricKeys<T>(
-  schema: z.ZodType<T>,
-) {
+function normalizeMetricKeys<T>(schema: z.ZodType<T>) {
   return z
     .record(z.string(), schema)
     .transform((obj): Partial<Record<MetricKey, T>> => {

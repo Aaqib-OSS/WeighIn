@@ -21,7 +21,7 @@ SDK 28.0.0, Stellar CLI 28.1.0 and Rust 1.95.0. See
 - [Installation](#installation)
 - [Quick Start](#quick-start)
 - [Configuration](#configuration)
-- [Documentation Guides](#documentation-guides)
+- [Documentation Guides](docs/)
 - [Troubleshooting](#troubleshooting)
 
 ## Key Features

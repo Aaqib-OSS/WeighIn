@@ -263,6 +263,9 @@ It downloads the generated artifacts, validates the report and metadata,
 checks that the report still corresponds to the current pull request revision,
 and creates or updates the benchmark comment.
 
+The comment Action locates its bundled entry point independently of the caller's current working
+directory. It reads the report and metadata relative to that working directory.
+
 The consumer runs trusted workflow code from the base repository rather than
 executing downloaded pull request code with a write token.
 
