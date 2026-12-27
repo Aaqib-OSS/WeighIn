@@ -69,7 +69,7 @@
     },
     {
       "path": "src/cli.ts",
-      "sha256": "1619ddf702a5f9c24b363ef9bea41ddbba381f45c8b724b89c8aa6e6c011f1d7"
+      "sha256": "ad6d5f97cfe551f3fa869f3de1386addbfeb6cb9bc83eae6634aa28f4b8671d0"
     },
     {
       "path": "src/comment-action.ts",

@@ -92,6 +92,8 @@ Positional arguments:
   results.json          Results file to write (default: ${DEFAULT_OUTPUT_PATH})
 
 Options:
+  --config <path>       TOML configuration for threshold evaluation (default: weighin.toml)
+  --base-fixtures <path> Compare HEAD fixtures with a local BASE fixture set
   --fixtures <path>     Fixtures file to measure (alternative to the positional argument)
   --rpc-url <url>       Standalone Stellar RPC endpoint (default: ${DEFAULT_RPC_URL})
   --deployment-timeout-seconds <n>
