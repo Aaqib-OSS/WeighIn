@@ -73221,7 +73221,7 @@ function renderComment(diff, violations, baseRef, headSha, policyOrigin) {
     }
     const sortedFunctions = [...contract.functions].sort(compareFunctions);
     const hasViolation = (fn) => sortedViolations.some(
-      (violation) => !violation.aggregate_id && contractLabel(violation) === contractLabel(contract) && violation.function_name === fn.function_name && violation.case_id === fn.case_id
+      (violation) => !violation.aggregate_id && (violation.logical_id === void 0 ? violation.contract_id === contract.contract_id : violation.logical_id === contract.logical_id && violation.fixture_id === contract.fixture_id) && violation.function_name === fn.function_name && violation.case_id === fn.case_id
     );
     const failingFunctions = sortedFunctions.filter(hasViolation);
     const passingFunctions = sortedFunctions.filter((fn) => !hasViolation(fn));
