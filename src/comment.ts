@@ -735,7 +735,10 @@ export function renderComment(
       sortedViolations.some(
         (violation) =>
           !violation.aggregate_id &&
-          contractLabel(violation as any) === contractLabel(contract) &&
+          (violation.logical_id === undefined
+            ? violation.contract_id === contract.contract_id
+            : violation.logical_id === contract.logical_id &&
+              violation.fixture_id === contract.fixture_id) &&
           violation.function_name === fn.function_name &&
           violation.case_id === fn.case_id,
       );

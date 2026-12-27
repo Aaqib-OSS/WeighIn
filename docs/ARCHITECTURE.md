@@ -5,9 +5,6 @@ This document explains how WeighIn measures Soroban smart contract resource
 usage, compares pull request changes against a baseline revision, evaluates
 configured thresholds, and publishes benchmark reports.
 
-WeighIn resolves relative WASM paths from the fixture file's directory,
-independently of the caller's current working directory.
-
 ## System Overview
 
 WeighIn consists of four major components:
@@ -265,6 +262,9 @@ A second workflow listens for completion of the producer workflow through
 It downloads the generated artifacts, validates the report and metadata,
 checks that the report still corresponds to the current pull request revision,
 and creates or updates the benchmark comment.
+
+The comment Action locates its bundled entry point independently of the caller's current working
+directory. It reads the report and metadata relative to that working directory.
 
 The consumer runs trusted workflow code from the base repository rather than
 executing downloaded pull request code with a write token.
