@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "verifiable WeighIn package build provenance",
-  "source_revision": "a084435f0b92960f4b0864d676226bc904128198",
+  "source_revision": "759ef46cffec53d336f6de1a533fca7a9a1f9cf0",
   "tools": {
     "node": "v22.20.0",
     "npm": "unavailable"
@@ -17,7 +17,7 @@
     },
     {
       "path": "bundled/index.js",
-      "sha256": "395b0a7f958d0d6b9d2276b78f8db21d33092b06ff17ba6373d0ea428ec500b7"
+      "sha256": "05f461c83ff7f657cf1be2979a3f993da5df86b78b25b24a4f38963a27819a65"
     },
     {
       "path": "native/simulation/Cargo.lock",
@@ -121,7 +121,7 @@
     },
     {
       "path": "src/measurement.ts",
-      "sha256": "6724214e1d8c4e84ee4ecc5dfc2122ab2ac8402117f3ca25e56a1d22647b1bcf"
+      "sha256": "c40823193e834b2cc9bc0518edb36f03835a32108288c8cb620c3d4dc1cec961"
     },
     {
       "path": "src/network.ts",
