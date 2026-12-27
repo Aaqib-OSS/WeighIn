@@ -86,8 +86,6 @@ describe("renderComment", () => {
 
     const violation: Violation = {
       contract_id: "contract-a",
-      fixture_id: diff.contracts[0].fixture_id,
-      logical_id: diff.contracts[0].logical_id,
       function_name: "function-1",
       case_id: "id:case-1",
       metric: "cpu_instructions",
