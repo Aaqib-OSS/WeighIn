@@ -32,6 +32,29 @@ function createMetrics(consumed: number, limit: number = 0): Metrics {
 }
 
 describe("diffBenchmarks", () => {
+  it("formats unchanged consumption as an exact zero percentage", () => {
+    const benchmark = (commit: string): ContractBenchmark => ({
+      contract_id: "contract-a",
+      git_commit: commit,
+      soroban_sdk_version: "1.0",
+      timestamp: 0,
+      benchmarks: [
+        {
+          function_name: "test",
+          wasm_sha256: "xyz",
+          metrics: createMetrics(12345),
+        },
+      ],
+    });
+    const diff = calculateDiff([benchmark("base")], [benchmark("head")]);
+    const { delta, pct } = diff.contracts[0].functions[0].metrics.find(
+      (metric) => metric.key === "cpu_instructions",
+    )!;
+    expect(delta).toBe(0);
+    expect(pct).toBe(0);
+    expect(formatDiffDelta(delta, pct)).toBe("0 (0.00%)");
+  });
+
   it("handles identical baseline and head", () => {
     const metrics = createMetrics(100);
     const base: ContractBenchmark[] = [
