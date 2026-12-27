@@ -2,6 +2,31 @@ import { describe, it, expect } from "vitest";
 import { Address, StrKey, xdr, nativeToScVal } from "@stellar/stellar-sdk";
 import { toScVal } from "../src/measurement";
 
+describe("Bytes arguments", () => {
+  it.each(["1234abcd", "base64:EjSrzQ=="])(
+    "decodes %s into the expected bytes",
+    (value) => {
+      const result = toScVal({ type: "Bytes", value });
+      expect(result.switch()).toEqual(xdr.ScValType.scvBytes());
+      expect(Buffer.from(result.bytes())).toEqual(
+        Buffer.from([0x12, 0x34, 0xab, 0xcd]),
+      );
+    },
+  );
+
+  it("rejects invalid hex instead of silently truncating the buffer", () => {
+    expect(() => toScVal({ type: "Bytes", value: "1234zzcd" })).toThrow(
+      "Invalid value for bytes: must be valid hex",
+    );
+  });
+
+  it("rejects malformed base64", () => {
+    expect(() => toScVal({ type: "Bytes", value: "base64:EjSr!!" })).toThrow(
+      "Invalid value for bytes: must be valid base64",
+    );
+  });
+});
+
 describe("toScVal Address argument conversion", () => {
   it.each([
     ["account", StrKey.encodeEd25519PublicKey(Buffer.alloc(32, 1))],

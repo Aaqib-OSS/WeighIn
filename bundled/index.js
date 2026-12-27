@@ -71194,6 +71194,13 @@ function toScVal(arg) {
     case "bytes": {
       if (typeof val !== "string")
         throw new Error("Invalid value for bytes: must be valid hex");
+      if (val.startsWith("base64:")) {
+        const encoded2 = val.slice("base64:".length);
+        const bytes = Buffer.from(encoded2, "base64");
+        if (bytes.toString("base64") !== encoded2)
+          throw new Error("Invalid value for bytes: must be valid base64");
+        return types.ScVal.scvBytes(bytes);
+      }
       if (!/^[0-9a-fA-F]*$/.test(val))
         throw new Error("Invalid value for bytes: must be valid hex");
       if (val.length % 2 !== 0)
