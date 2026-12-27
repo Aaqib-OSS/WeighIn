@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { xdr, nativeToScVal } from "@stellar/stellar-sdk";
+import { Address, StrKey, xdr, nativeToScVal } from "@stellar/stellar-sdk";
 import { toScVal } from "../src/measurement";
 
 describe("Bytes arguments", () => {
@@ -23,6 +23,25 @@ describe("Bytes arguments", () => {
   it("rejects malformed base64", () => {
     expect(() => toScVal({ type: "Bytes", value: "base64:EjSr!!" })).toThrow(
       "Invalid value for bytes: must be valid base64",
+    );
+  });
+});
+
+describe("toScVal Address argument conversion", () => {
+  it.each([
+    ["account", StrKey.encodeEd25519PublicKey(Buffer.alloc(32, 1))],
+    ["contract", StrKey.encodeContract(Buffer.alloc(32, 2))],
+  ])("encodes a %s address as scvAddress", (_, value) => {
+    const result = toScVal({ type: "Address", value });
+    expect(result.switch().name).toBe("scvAddress");
+    expect(result.toXDR("base64")).toBe(
+      Address.fromString(value).toScVal().toXDR("base64"),
+    );
+  });
+
+  it.each(["not-an-address", "G123", "C123"])("rejects %s", (value) => {
+    expect(() => toScVal({ type: "Address", value })).toThrow(
+      /Invalid value for address: .+/,
     );
   });
 });

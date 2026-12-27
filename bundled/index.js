@@ -71194,13 +71194,6 @@ function toScVal(arg) {
     case "bytes": {
       if (typeof val !== "string")
         throw new Error("Invalid value for bytes: must be valid hex");
-      if (val.startsWith("base64:")) {
-        const encoded2 = val.slice("base64:".length);
-        const bytes = Buffer.from(encoded2, "base64");
-        if (bytes.toString("base64") !== encoded2)
-          throw new Error("Invalid value for bytes: must be valid base64");
-        return types.ScVal.scvBytes(bytes);
-      }
       if (!/^[0-9a-fA-F]*$/.test(val))
         throw new Error("Invalid value for bytes: must be valid hex");
       if (val.length % 2 !== 0)
@@ -73228,7 +73221,7 @@ function renderComment(diff, violations, baseRef, headSha, policyOrigin) {
     }
     const sortedFunctions = [...contract.functions].sort(compareFunctions);
     const hasViolation = (fn) => sortedViolations.some(
-      (violation) => !violation.aggregate_id && contractLabel(violation) === contractLabel(contract) && violation.function_name === fn.function_name && violation.case_id === fn.case_id
+      (violation) => !violation.aggregate_id && (violation.logical_id === void 0 ? violation.contract_id === contract.contract_id : violation.logical_id === contract.logical_id && violation.fixture_id === contract.fixture_id) && violation.function_name === fn.function_name && violation.case_id === fn.case_id
     );
     const failingFunctions = sortedFunctions.filter(hasViolation);
     const passingFunctions = sortedFunctions.filter((fn) => !hasViolation(fn));
