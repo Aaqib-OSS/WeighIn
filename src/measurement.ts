@@ -1544,6 +1544,18 @@ export async function runMeasurement(
     assertValidMinTtl(opts.minTtlLedgers);
   }
 
+  if (opts.rpcUrl !== undefined) {
+    const message = "Invalid RPC URL: must start with http:// or https://";
+    try {
+      new URL(opts.rpcUrl);
+    } catch {
+      throw new Error(message);
+    }
+    if (!/^https?:\/\//i.test(opts.rpcUrl)) {
+      throw new Error(message);
+    }
+  }
+
   const lease = await acquireDeployerKey(opts.keyFile);
   try {
     return await measureWithKeyFile(opts, lease.keyFile);

@@ -1,5 +1,22 @@
 import { describe, it, expect } from "vitest";
-import { toScVal } from "../src/measurement";
+import { runMeasurement, toScVal } from "../src/measurement";
+
+describe("runMeasurement RPC URL validation", () => {
+  it.each(["ftp://localhost:8000", "not a URL", "https://"])(
+    "rejects %s before loading fixtures",
+    async (rpcUrl) => {
+      await expect(
+        runMeasurement({
+          fixturesPath: "missing.json",
+          gitCommit: "abc",
+          rpcUrl,
+        }),
+      ).rejects.toThrow(
+        new Error("Invalid RPC URL: must start with http:// or https://"),
+      );
+    },
+  );
+});
 import { Keypair } from "@stellar/stellar-sdk";
 
 describe("configured argument conversion", () => {
