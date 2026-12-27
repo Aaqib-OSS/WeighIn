@@ -330,6 +330,14 @@ export function toScVal(arg: InvocationArg): xdr.ScVal {
     case "bytes": {
       if (typeof val !== "string")
         throw new Error("Invalid value for bytes: must be valid hex");
+      // Require a prefix because hex strings can also be valid base64.
+      if (val.startsWith("base64:")) {
+        const encoded = val.slice("base64:".length);
+        const bytes = Buffer.from(encoded, "base64");
+        if (bytes.toString("base64") !== encoded)
+          throw new Error("Invalid value for bytes: must be valid base64");
+        return xdr.ScVal.scvBytes(bytes);
+      }
       if (!/^[0-9a-fA-F]*$/.test(val))
         throw new Error("Invalid value for bytes: must be valid hex");
       if (val.length % 2 !== 0)
